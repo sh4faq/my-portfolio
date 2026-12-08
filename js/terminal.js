@@ -66,11 +66,27 @@
             return lines;
         },
 
+        work: () => commands.projects(),
+
+        findings: () => [
+            '<span class="terminal-success">Findings</span>',
+            '',
+            '  Parser allowlist bypass in the SQL expression engine (Intigriti)',
+            '  Email injection in a Frappe-based contact form (HackerOne)',
+            '  SSRF in a GenAI Knowledge Base web crawler (Intigriti)',
+            '  Admin user enumeration via Cognito ForgotPassword (HackerOne)',
+            '  OAuth token exposure on the public authorize page (Bugcrowd)',
+            '  Hardcoded production API credentials in a public JS config (Bugcrowd)',
+            '  Unauthenticated mail relay (HackerOne)',
+            '',
+            'Type <span class="cmd-highlight">cd findings</span> for the details.',
+        ],
+
         experience: () => [
             '<span class="terminal-success">Experience</span>',
             '',
             '  <span class="cmd-highlight">Equinox</span>           Front Desk and Manager on Duty (2023 to Present)',
-            '  <span class="cmd-highlight">Yonkers Car Wash</span>  Website & operations (2025 to Present)',
+            '  <span class="cmd-highlight">Yonkers Car Wash</span>  Family Business (2025 to Present)',
             '  <span class="cmd-highlight">Central Deli</span>      Co-owner (2023 to 2025)',
             '  <span class="cmd-highlight">Bug Bounty</span>        HackerOne / Bugcrowd / Intigriti (2024 to Present)',
             '',
@@ -90,6 +106,7 @@
         certs: () => [
             '<span class="terminal-success">Certifications</span>',
             '',
+            '  ✓ Anthropic Cyber Verification Program, May 2026',
             '  ✓ CompTIA Security+ SY0-701, July 2024',
             '  ✓ Google Cybersecurity Certificate, August 2024',
             '  ✓ CodePath Intermediate Cyber & Python, October 2024',
@@ -141,6 +158,8 @@
         { title: 'Wholesome Habits', desc: 'Nutrition consulting site. Glassmorphism UI, 3D tilt effects, booking flows.', tech: 'React, JavaScript ES6+, CSS3' },
         { title: 'HackTheBox Labs', desc: 'Completed numerous labs focused on ethical hacking and bug bounty methodologies.', tech: 'Pentesting, CTF, Linux' },
         { title: 'CodePath Blue Team', desc: 'Infrastructure hardening: NGINX rate-limiting, SNORT IDS, Auditd, Splunk log analysis.', tech: 'NGINX, SNORT, Splunk, Wireshark' },
+        { title: 'Gesture-Based Fruit Ninja', desc: 'A Fruit Ninja clone played with real fingers over a webcam. MediaPipe tracks the fingertips and face tracking adds 3D parallax.', tech: 'JavaScript, Three.js, MediaPipe, Canvas2D' },
+        { title: 'Point Cloud Hand Destruction', desc: 'A TouchDesigner point cloud you break apart with your hands. MediaPipe tracks the wrist, and the form comes back together when you pull away.', tech: 'TouchDesigner, MediaPipe, GLSL' },
     ];
 
     function handleCommand(cmd) {
