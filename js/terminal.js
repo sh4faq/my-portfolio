@@ -41,8 +41,8 @@
             'CompTIA Security+ certified. CS graduate of CUNY Lehman College.',
             '',
             'I build secure systems, hunt vulnerabilities, and contribute',
-            'to open-source security tools. Currently active on HackerOne',
-            'and Bugcrowd with triaged findings across multiple programs.',
+            'to open-source security tools. Bug bounty research on HackerOne,',
+            'Bugcrowd and Intigriti.',
         ],
 
         skills: () => [
@@ -71,13 +71,11 @@
         findings: () => [
             '<span class="terminal-success">Findings</span>',
             '',
-            '  Parser allowlist bypass in the SQL expression engine (Intigriti)',
-            '  Email injection in a Frappe-based contact form (HackerOne)',
-            '  SSRF in a GenAI Knowledge Base web crawler (Intigriti)',
-            '  Admin user enumeration via Cognito ForgotPassword (HackerOne)',
-            '  OAuth token exposure on the public authorize page (Bugcrowd)',
-            '  Hardcoded production API credentials in a public JS config (Bugcrowd)',
-            '  Unauthenticated mail relay (HackerOne)',
+            '  Parser allowlist bypass in the SQL expression engine',
+            '  Email injection in a contact form',
+            '  Admin user enumeration via Cognito ForgotPassword',
+            '  OAuth token exposure on the public authorize page',
+            '  Hardcoded production API credentials in a public JS config',
             '',
             'Type <span class="cmd-highlight">cd findings</span> for the details.',
         ],
@@ -97,10 +95,10 @@
             '<span class="terminal-success">Education</span>',
             '',
             '  <span class="cmd-highlight">CUNY Lehman College</span>',
-            '  B.S. Computer Science | GPA: 3.4 | May 2026',
+            '  B.S. Computer Science | GPA: 3.49 | May 2026',
             '',
             '  <span class="cmd-highlight">Self-Directed Cybersecurity</span>',
-            '  CTFs, HackTheBox, bug bounties, PortSwigger Academy (2022 to Present)',
+            '  CTFs, HackTheBox, bug bounties (2022 to Present)',
         ],
 
         certs: () => [
@@ -109,7 +107,7 @@
             '  ✓ Anthropic Cyber Verification Program, May 2026',
             '  ✓ CompTIA Security+ SY0-701, July 2024',
             '  ✓ Google Cybersecurity Certificate, August 2024',
-            '  ✓ CodePath Intermediate Cyber & Python, October 2024',
+            '  ✓ CodePath Intermediate Cybersecurity, with Honors, Fall 2024',
         ],
 
         contact: () => [
@@ -148,17 +146,17 @@
 
     // Project details for "project <n>"
     const projectDetails = [
-        { title: 'MCP-Kali-Server', desc: 'AI-powered pentesting framework. Added 12 recon tools, SSH sessions, reverse shells. PR #5 merged.', tech: 'Python, Flask, Docker, Git' },
-        { title: 'Burp Suite Automation API', desc: 'REST API extension for Burp Suite. Automates scans and enables AI tool integration.', tech: 'Python, Jython, Burp Suite, Flask' },
-        { title: 'Bug Bounty Hunting', desc: 'Active on HackerOne & Bugcrowd. Reported findings: mail relay (Medium), hardcoded API creds (High), user enumeration (High).', tech: 'Burp Suite, Recon tools' },
-        { title: 'Flash MMO Protocol RE', desc: 'Reverse-engineered SmartFoxServer protocol, decompiled SWF/DLLs, found client-side anti-cheat bypass.', tech: 'Wireshark, Ghidra, Cheat Engine, JPEXS' },
-        { title: 'Game Asset RE Toolkit', desc: 'Reverse-engineered VXL/HVA/MIX formats for Red Alert 2 modding. Built Blender exporter addon.', tech: 'Python, Blender API, Hex Editing' },
-        { title: 'Full-Stack Merchant System', desc: 'PERN stack CRUD app with search, sort, dark mode. Deployed on Vercel + Railway.', tech: 'React, Node.js, Express, PostgreSQL' },
-        { title: 'Yonkers Car Wash', desc: 'Full website & CRM. VIP signup wizard, membership management, Netlify Forms, remote monitoring.', tech: 'HTML/CSS/JS, Netlify, Responsive Design' },
-        { title: 'Wholesome Habits', desc: 'Nutrition consulting site. Glassmorphism UI, 3D tilt effects, booking flows.', tech: 'React, JavaScript ES6+, CSS3' },
-        { title: 'HackTheBox Labs', desc: 'Completed numerous labs focused on ethical hacking and bug bounty methodologies.', tech: 'Pentesting, CTF, Linux' },
+        { title: 'MCP-Kali-Server', desc: 'AI pentesting framework. Added 10 recon tools an AI agent can call, Claude Code support and setup guides. PR #5 merged.', tech: 'Python, Flask, MCP, Git' },
+        { title: 'Burp Suite Automation API', desc: 'Burp Suite extension with a local REST API. A script or an AI agent can read proxy history, send requests to Repeater and Intruder, and manage scope.', tech: 'Python, Jython, Burp Extender API' },
+        { title: 'Bug Bounty Hunting', desc: 'Bug bounty research on HackerOne, Bugcrowd and Intigriti. Type findings for the list.', tech: 'Burp Suite, Recon tools' },
+        { title: 'Flash MMO Protocol RE', desc: 'Reverse-engineered SmartFoxServer protocol, decompiled the SWF and the native client, found client-side anti-cheat bypass.', tech: 'Wireshark, Ghidra, Cheat Engine, JPEXS' },
+        { title: 'Game Asset RE Toolkit', desc: 'Worked through Red Alert 2 voxel files in hex dumps, wrote a Blender exporter, Python tools and a guide to adding units.', tech: 'Python, Blender API, Hex Editing' },
+        { title: 'Full-Stack Merchant System', desc: 'Merchant management app with search, sorting, CSV import and export, bulk actions, undo and dark mode.', tech: 'React, Node.js, Express, PostgreSQL' },
+        { title: 'Yonkers Car Wash', desc: 'Website for a family car wash. Three-step Unlimited signup with a live monthly total, Netlify Forms, careers and review pages.', tech: 'HTML/CSS/JS, Netlify, Responsive Design' },
+        { title: 'Wholesome Habits', desc: 'Nutrition consulting site. Glassmorphism UI, 3D tilt effects, FAQ and a contact form.', tech: 'React, JavaScript ES6+, CSS3' },
+        { title: 'HackTheBox Labs', desc: 'Hands-on labs in web and network attacks.', tech: 'Pentesting, CTF, Linux' },
         { title: 'CodePath Blue Team', desc: 'Infrastructure hardening: NGINX rate-limiting, SNORT IDS, Auditd, Splunk log analysis.', tech: 'NGINX, SNORT, Splunk, Wireshark' },
-        { title: 'Gesture-Based Fruit Ninja', desc: 'A Fruit Ninja clone played with real fingers over a webcam. MediaPipe tracks the fingertips and face tracking adds 3D parallax.', tech: 'JavaScript, Three.js, MediaPipe, Canvas2D' },
+        { title: 'Gesture-Based Fruit Ninja', desc: 'A Fruit Ninja clone played with real fingers over a webcam. MediaPipe tracks the fingertips and face tracking adds 3D parallax.', tech: 'JavaScript, MediaPipe, Canvas2D' },
         { title: 'Point Cloud Hand Destruction', desc: 'A TouchDesigner point cloud you break apart with your hands. MediaPipe tracks the wrist, and the form comes back together when you pull away.', tech: 'TouchDesigner, MediaPipe, GLSL' },
     ];
 

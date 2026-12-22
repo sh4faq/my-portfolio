@@ -34,10 +34,6 @@
   --accent-glow:  rgba(200, 169, 106, 0.32);
 
   /* Severity coding for findings — desaturated for the dark canvas */
-  --sev-critical: #e26d6d;
-  --sev-high:     #d9a35f;
-  --sev-info:     #8b8273;
-  --sev-valid:    #7eb87a;
 
   /* Type */
   --font-sans:    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -1182,36 +1178,12 @@ video {
 }
 
 /* ─────────────────────────── Findings */
-.finding-severity {
-  position: relative;
-  padding-left: 1.25rem;
-  font-family: var(--font-mono);
-  font-size: 10.5px;
-  font-weight: 500;
-  color: var(--ink-2);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
+.finding-meta {
   margin-bottom: 0.85rem;
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 0.5rem 0.75rem;
-}
-
-.finding-severity::before {
-  content: '';
-  position: absolute;
-  left: 0;
-  top: 0.45em;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--ink-2);
-  box-shadow: 0 0 8px currentColor;
 }
 
 /* Company-type chip: short 2-3 word descriptor of what kind of company
-   this finding was reported on. Sits at the end of the severity row. */
+   this finding was on. */
 .finding-type {
   display: inline-flex;
   align-items: center;
@@ -1226,24 +1198,6 @@ video {
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
-
-.finding:nth-of-type(1) .finding-severity { color: var(--sev-critical); }
-.finding:nth-of-type(1) .finding-severity::before { background: var(--sev-critical); }
-
-.finding:nth-of-type(2) .finding-severity,
-.finding:nth-of-type(3) .finding-severity,
-.finding:nth-of-type(4) .finding-severity { color: var(--sev-high); }
-.finding:nth-of-type(2) .finding-severity::before,
-.finding:nth-of-type(3) .finding-severity::before,
-.finding:nth-of-type(4) .finding-severity::before { background: var(--sev-high); }
-
-.finding:nth-of-type(5) .finding-severity,
-.finding:nth-of-type(6) .finding-severity { color: var(--sev-info); }
-.finding:nth-of-type(5) .finding-severity::before,
-.finding:nth-of-type(6) .finding-severity::before { background: var(--sev-info); }
-
-.finding:nth-of-type(7) .finding-severity { color: var(--sev-valid); }
-.finding:nth-of-type(7) .finding-severity::before { background: var(--sev-valid); }
 
 .finding-title {
   font-size: 1.18rem;
@@ -1385,13 +1339,13 @@ video {
 
 @media (max-width: 540px) {
   .credentials-list li {
-    flex-wrap: wrap;
-    align-items: flex-start;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.15rem 0.85rem;
   }
   .credentials-list .cred-meta {
+    grid-column: 2;
     margin-left: 0;
-    width: 100%;
-    margin-top: 0.15rem;
   }
 }
 
