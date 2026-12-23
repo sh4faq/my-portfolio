@@ -8,13 +8,6 @@
     let historyIndex = -1;
 
     // Project data for terminal
-    const projects = [
-        'MCP-Kali-Server', 'Burp Suite Automation API', 'Bug Bounty Hunting',
-        'Flash MMO Protocol RE', 'Game Asset RE Toolkit', 'Full-Stack Merchant System',
-        'Yonkers Car Wash', 'Wholesome Habits', 'HackTheBox Labs', 'CodePath Blue Team',
-        'Gesture-Based Fruit Ninja', 'Point Cloud Hand Destruction'
-    ];
-
     const commands = {
         help: () => [
             '<span class="terminal-output-text">Available commands:</span>',
@@ -59,8 +52,8 @@
 
         projects: () => {
             const lines = ['<span class="terminal-success">Projects</span>', ''];
-            projects.forEach((name, i) => {
-                lines.push(`  <span class="cmd-highlight">[${i}]</span> ${name}`);
+            projectDetails.forEach((p, i) => {
+                lines.push(`  <span class="cmd-highlight">[${i}]</span> ${p.title}`);
             });
             lines.push('', 'Type <span class="cmd-highlight">project &lt;number&gt;</span> for details.');
             return lines;
@@ -113,6 +106,7 @@
         contact: () => [
             '<span class="terminal-success">Contact</span>',
             '',
+            '  <span class="cmd-highlight">Email</span>     <a href="mailto:hamzehemreish37@gmail.com" class="terminal-link">hamzehemreish37@gmail.com</a>',
             '  <span class="cmd-highlight">LinkedIn</span>  <a href="https://www.linkedin.com/in/hamzeh-emreish" target="_blank" class="terminal-link">linkedin.com/in/hamzeh-emreish</a>',
             '  <span class="cmd-highlight">GitHub</span>    <a href="https://github.com/sh4faq" target="_blank" class="terminal-link">github.com/sh4faq</a>',
         ],
@@ -146,18 +140,19 @@
 
     // Project details for "project <n>"
     const projectDetails = [
-        { title: 'MCP-Kali-Server', desc: 'AI pentesting framework. Added 10 recon tools an AI agent can call, Claude Code support and setup guides. PR #5 merged.', tech: 'Python, Flask, MCP, Git' },
+        { title: 'MCP Kali Server', desc: 'AI pentesting framework. Added 10 recon tools an AI agent can call, Claude Code support and setup guides. PR #5 merged.', tech: 'Python, Flask, MCP, Git' },
         { title: 'Burp Suite Automation API', desc: 'Burp Suite extension with a local REST API. A script or an AI agent can read proxy history, send requests to Repeater and Intruder, and manage scope.', tech: 'Python, Jython, Burp Extender API' },
         { title: 'Bug Bounty Hunting', desc: 'Bug bounty research on HackerOne, Bugcrowd and Intigriti. Type findings for the list.', tech: 'Burp Suite, Recon tools' },
         { title: 'Flash MMO Protocol RE', desc: 'Reverse-engineered SmartFoxServer protocol, decompiled the SWF and the native client, found client-side anti-cheat bypass.', tech: 'Wireshark, Ghidra, Cheat Engine, JPEXS' },
-        { title: 'Game Asset RE Toolkit', desc: 'Worked through Red Alert 2 voxel files in hex dumps, wrote a Blender exporter, Python tools and a guide to adding units.', tech: 'Python, Blender API, Hex Editing' },
-        { title: 'Full-Stack Merchant System', desc: 'Merchant management app with search, sorting, CSV import and export, bulk actions, undo and dark mode.', tech: 'React, Node.js, Express, PostgreSQL' },
+        { title: 'My own tanks in Red Alert 2', desc: 'Worked through Red Alert 2 voxel files in hex dumps, wrote a Blender exporter, Python tools and a guide to adding units.', tech: 'Python, Blender API, Hex Editing' },
+        { title: 'Full-stack merchant system', desc: 'Merchant management app with search, sorting, CSV import and export, bulk actions, undo and dark mode.', tech: 'React, Node.js, Express, PostgreSQL' },
+        { title: 'Inside my own camera recorder', desc: 'A root shell on my own security camera recorder, through its serial port. A restart put it back to normal.', tech: 'Serial console, embedded Linux' },
         { title: 'Yonkers Car Wash', desc: 'Website for a family car wash. Three-step Unlimited signup with a live monthly total, Netlify Forms, careers and review pages.', tech: 'HTML/CSS/JS, Netlify, Responsive Design' },
         { title: 'Wholesome Habits', desc: 'Nutrition consulting site. Glassmorphism UI, 3D tilt effects, FAQ and a contact form.', tech: 'React, JavaScript ES6+, CSS3' },
         { title: 'HackTheBox Labs', desc: 'Hands-on labs in web and network attacks.', tech: 'Pentesting, CTF, Linux' },
         { title: 'CodePath Blue Team', desc: 'Infrastructure hardening: NGINX rate-limiting, SNORT IDS, Auditd, Splunk log analysis.', tech: 'NGINX, SNORT, Splunk, Wireshark' },
-        { title: 'Gesture-Based Fruit Ninja', desc: 'A Fruit Ninja clone played with real fingers over a webcam. MediaPipe tracks the fingertips and face tracking adds 3D parallax.', tech: 'JavaScript, MediaPipe, Canvas2D' },
-        { title: 'Point Cloud Hand Destruction', desc: 'A TouchDesigner point cloud you break apart with your hands. MediaPipe tracks the wrist, and the form comes back together when you pull away.', tech: 'TouchDesigner, MediaPipe, GLSL' },
+        { title: 'Fruit Ninja, by hand', desc: 'A Fruit Ninja clone played with real fingers over a webcam. MediaPipe tracks the fingertips and face tracking adds 3D parallax.', tech: 'JavaScript, MediaPipe, Canvas2D' },
+        { title: 'Point-cloud hand destruction', desc: 'A TouchDesigner point cloud you break apart with your hands. MediaPipe tracks the wrist, and the form comes back together when you pull away.', tech: 'TouchDesigner, MediaPipe, GLSL' },
     ];
 
     function handleCommand(cmd) {
@@ -166,7 +161,7 @@
         const base = parts[0];
 
         // Echo the command
-        addLine(`<span class="terminal-prompt-text">visitor@hamzeh.hack:~$</span> <span class="terminal-cmd-text">${escapeHtml(cmd)}</span>`);
+        addLine(`<span class="terminal-prompt-text">visitor@hamzehemreish.com:~$</span> <span class="terminal-cmd-text">${escapeHtml(cmd)}</span>`);
 
         if (!base) return;
 

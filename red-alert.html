@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My own tanks in Red Alert 2 | Hamzeh Emreish</title>
+  <meta name="description" content="How a tank is stored in a game from 2000, and how I put my own units into it.">
+  <meta name="theme-color" content="#0a0908">
+  <link rel="canonical" href="https://hamzehemreish.com/red-alert.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hamzeh Emreish">
+  <meta property="og:title" content="My own tanks in Red Alert 2 | Hamzeh Emreish">
+  <meta property="og:description" content="How a tank is stored in a game from 2000, and how I put my own units into it.">
+  <meta property="og:url" content="https://hamzehemreish.com/red-alert.html">
+  <meta property="og:image" content="https://hamzehemreish.com/pics/og-red-alert.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the page</a>
+
+  <header class="head" id="head">
+    <div class="wrap head-in">
+      <a class="brand" href="index.html#top">Hamzeh Emreish</a>
+      <nav class="nav" id="nav" aria-label="Sections">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#findings">Findings</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#education">Education</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#reach">Contact</a>
+      </nav>
+      <a class="btn btn-gold btn-sm" href="Hamzeh_Emreish_Resume.pdf" download>Resume</a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
+  </header>
+
+  <main id="main" class="story">
+
+    <header class="story-head">
+      <div class="wrap">
+        <a class="back" href="index.html#work">Back to all work</a>
+        <h1>My own tanks in Red Alert 2</h1>
+        <p class="lead">Red Alert 2 is a strategy game from 2000, and I still play it with a mod called Mental Omega. I wanted my own units in it, so I took the game's files apart to see how a tank is stored.</p>
+      </div>
+      <figure class="story-hero wrap"><img src="pics/work/ra-group.jpg" alt="Four tanks and three aircraft built from small cubes, on a dark floor" width="2400" height="1200" fetchpriority="high"></figure>
+    </header>
+
+    <section class="story-sec">
+      <div class="wrap">
+        <h2>What a tank file looks like</h2>
+        <div class="prose">
+          <p>A vehicle in this game is built from small cubes called voxels. Its file says where each cube sits, what colour it has and which way it faces.</p>
+          <p>Fans of the game worked this format out years ago and wrote it down. I wanted to understand it myself, so I worked through the files in hex dumps. These are the first 48 bytes of my Arbalest tank.</p>
+        </div>
+        <div class="hex" tabindex="0" role="group" aria-label="The first 48 bytes of the file"><table><tr><td>000000</td><td class="k1">56</td><td class="k1">6F</td><td class="k1">78</td><td class="k1">65</td><td class="k1">6C</td><td class="k1">20</td><td class="k1">41</td><td class="k1">6E</td><td class="k1">69</td><td class="k1">6D</td><td class="k1">61</td><td class="k1">74</td><td class="k1">69</td><td class="k1">6F</td><td class="k1">6E</td><td>00</td><td class="a">Voxel Animation.</td></tr><tr><td>000010</td><td>01</td><td>00</td><td>00</td><td>00</td><td class="k2">01</td><td class="k2">00</td><td class="k2">00</td><td class="k2">00</td><td>01</td><td>00</td><td>00</td><td>00</td><td class="k3">68</td><td class="k3">83</td><td class="k3">01</td><td class="k3">00</td><td class="a">............h...</td></tr><tr><td>000020</td><td class="k4">10</td><td class="k4">1F</td><td>00</td><td>00</td><td>00</td><td>AB</td><td>00</td><td>AB</td><td>00</td><td>AB</td><td>AB</td><td>00</td><td>AB</td><td>00</td><td>57</td><td>FF</td><td class="a">..............W.</td></tr></table></div>
+        <ul class="hex-key">
+          <li><i class="k1"></i><span><b>What kind of file it is.</b> The text on the right reads Voxel Animation.</span></li>
+          <li><i class="k2"></i><span><b>How many parts are inside.</b> This file has one, the hull. The turret has a file of its own.</span></li>
+          <li><i class="k3"></i><span><b>How much room the cubes take.</b> Here it is 99,176 bytes.</span></li>
+          <li><i class="k4"></i><span><b>Which colours belong to the player.</b> Numbers 16 to 31 turn red, blue or gold in the game.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="story-sec">
+      <div class="wrap col-fig">
+        <div class="col-text">
+          <h2>One column of cubes</h2>
+          <div class="prose">
+            <p>The cubes are stored in columns, from the ground up. This is one column out of the Arbalest's hull. Its four cubes take eleven bytes.</p>
+          </div>
+          <p class="bytes" aria-label="The eleven bytes for the four cubes"><b class="k3">08</b><b class="k2">04</b><b class="k1">5C</b><b>70</b><b class="k1">5B</b><b>61</b><b class="k1">5A</b><b>07</b><b class="k4">1A</b><b>AD</b><b class="k2">04</b></p>
+          <ul class="hex-key is-list">
+            <li><i class="k3"></i><span><b>Skip eight.</b> The lowest eight places are empty.</span></li>
+            <li><i class="k2"></i><span><b>Four cubes follow.</b> The same number stands at the end again.</span></li>
+            <li><i class="k1"></i><span><b>Colours 92, 91 and 90.</b> Three shades of steel out of the game's 256 colours.</span></li>
+            <li><i class="k4"></i><span><b>Colour 26.</b> This cube takes the player's colour.</span></li>
+            <li><i class="k0"></i><span><b>The bytes between them.</b> The direction each cube faces, so the game can light it.</span></li>
+          </ul>
+        </div>
+        <svg class="stack" viewBox="0 0 160 512" role="img" aria-labelledby="stack-title"><title id="stack-title">The column drawn out: eight empty places at the bottom, three steel cubes and one gold cube on top</title><path d="M22 176V448l58 29l58 -29V176M80 477V205" fill="none" stroke="#5a5347" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M22 414l58 29l58 -29" fill="none" stroke="#5a5347" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/><path d="M22 380l58 29l58 -29" fill="none" stroke="#5a5347" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/><path d="M22 346l58 29l58 -29" fill="none" stroke="#5a5347" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/><path d="M22 312l58 29l58 -29" fill="none" stroke="#5a5347" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/><path d="M22 278l58 29l58 -29" fill="none" stroke="#5a5347" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/><path d="M22 244l58 29l58 -29" fill="none" stroke="#5a5347" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/><path d="M22 210l58 29l58 -29" fill="none" stroke="#5a5347" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/><path d="M80 113l58 29l-58 29l-58 -29z" fill="#707092" stroke="#0a0908" stroke-width="1.5" stroke-linejoin="round"/><path d="M22 142l58 29v34l-58 -29z" fill="#4d4d65" stroke="#0a0908" stroke-width="1.5" stroke-linejoin="round"/><path d="M138 142l-58 29v34l58 -29z" fill="#373749" stroke="#0a0908" stroke-width="1.5" stroke-linejoin="round"/><path d="M80 79l58 29l-58 29l-58 -29z" fill="#8181a4" stroke="#0a0908" stroke-width="1.5" stroke-linejoin="round"/><path d="M22 108l58 29v34l-58 -29z" fill="#595971" stroke="#0a0908" stroke-width="1.5" stroke-linejoin="round"/><path d="M138 108l-58 29v34l58 -29z" fill="#404051" stroke="#0a0908" stroke-width="1.5" stroke-linejoin="round"/><path d="M80 45l58 29l-58 29l-58 -29z" fill="#9292b5" stroke="#0a0908" stroke-width="1.5" stroke-linejoin="round"/><path d="M22 74l58 29v34l-58 -29z" fill="#65657d" stroke="#0a0908" stroke-width="1.5" stroke-linejoin="round"/><path d="M138 74l-58 29v34l58 -29z" fill="#49495a" stroke="#0a0908" stroke-width="1.5" stroke-linejoin="round"/><path d="M80 11l58 29l-58 29l-58 -29z" fill="#ffda85" stroke="#0a0908" stroke-width="1.5" stroke-linejoin="round"/><path d="M22 40l58 29v34l-58 -29z" fill="#b2965c" stroke="#0a0908" stroke-width="1.5" stroke-linejoin="round"/><path d="M138 40l-58 29v34l58 -29z" fill="#806c42" stroke="#0a0908" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="wrap">
+        <div class="prose">
+          <p>To be sure no detail was missing, my tools read 461 models from the game and the mod and wrote them out again. Not one byte was different. The same test passed on 516 sprite files.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-sec">
+      <div class="wrap">
+        <h2>From an idea to the game</h2>
+        <ol class="path">
+          <li>
+            <button class="shot" type="button" data-src="pics/work/ra-parts.jpg" data-type="image" data-caption="The Arbalest with its turret lifted off the hull" aria-label="Open the picture: The Arbalest with its turret lifted off the hull"><img src="pics/work/ra-parts.jpg" alt="The Arbalest tank with its turret lifted off the hull" width="900" height="900" loading="lazy"></button>
+            <h3>Build it</h3>
+            <p>A Python script places every cube. The Arbalest has 34,707 of them, hull and turret together.</p>
+          </li>
+          <li>
+            <button class="shot" type="button" data-src="pics/work/ra-colours.jpg" data-type="image" data-caption="The Moloch in four player colours" aria-label="Open the picture: The Moloch in four player colours"><img src="pics/work/ra-colours.jpg" alt="The Moloch four times, with gold, red, blue and green plates" width="900" height="900" loading="lazy"></button>
+            <h3>Paint it</h3>
+            <p>Sixteen of the game's colours change with the player, so one tank can fight for any side.</p>
+          </li>
+          <li>
+            <button class="shot" type="button" data-src="pics/work/ra-turn.png" data-type="image" data-caption="The Arbalest from eight sides, at the size the game draws it, enlarged" aria-label="Open the picture: The Arbalest from eight sides, at the size the game draws it, enlarged"><img src="pics/work/ra-turn.png" alt="The Arbalest seen from eight directions, set in a circle" width="1080" height="1080" loading="lazy"></button>
+            <h3>Test it</h3>
+            <p>A script runs 58 checks on the files. It also turns the turret through 96 positions to be sure it never cuts into the hull.</p>
+          </li>
+          <li>
+            <button class="shot" type="button" data-src="pics/work/ra-menu.png" data-type="image" data-caption="The build menu in a running game, November 25, 2026. The new units have their own icons." aria-label="Open the picture: The build menu in a running game, November 25, 2026"><img src="pics/work/ra-menu.png" alt="The game's build menu with twelve icons, among them Arbalest, Cerberus, Reaver, Moloch, Seraph, Tempest and Nova" width="396" height="900" loading="lazy"></button>
+            <h3>Play it</h3>
+            <p>Then I start a game and build one. Anything that looks wrong goes back to the first step.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="story-sec">
+      <div class="wrap">
+        <h2>The units</h2>
+        <div class="prose"><p>Eight new units, all running in the game. The pictures are drawn from the same files the game loads.</p></div>
+        <ul class="units">
+          <li><button class="shot" type="button" data-src="pics/work/ra-arbalest.jpg" data-type="image" data-caption="Arbalest" aria-label="Open the picture: Arbalest"><img src="pics/work/ra-arbalest.jpg" alt="The Arbalest, a light grey tank with gold rings on its gun" width="960" height="720" loading="lazy"></button><h3>Arbalest</h3><p>A light, fast tank with a long gun.</p></li>
+          <li><button class="shot" type="button" data-src="pics/work/ra-reaver.jpg" data-type="image" data-caption="Reaver" aria-label="Open the picture: Reaver"><img src="pics/work/ra-reaver.jpg" alt="The Reaver, a dark tank with a pale coil around its gun" width="960" height="720" loading="lazy"></button><h3>Reaver</h3><p>Fires three bolts of lightning at a time.</p></li>
+          <li><button class="shot" type="button" data-src="pics/work/ra-cerberus.jpg" data-type="image" data-caption="Cerberus" aria-label="Open the picture: Cerberus"><img src="pics/work/ra-cerberus.jpg" alt="The Cerberus, a dark tank with three nozzles and a plough" width="960" height="720" loading="lazy"></button><h3>Cerberus</h3><p>Three flame throwers on one turret.</p></li>
+          <li><button class="shot" type="button" data-src="pics/work/ra-moloch.jpg" data-type="image" data-caption="Moloch" aria-label="Open the picture: Moloch"><img src="pics/work/ra-moloch.jpg" alt="The Moloch, a large dark tank with a toothed ram" width="960" height="720" loading="lazy"></button><h3>Moloch</h3><p>Slow and heavy, with the longest reach of them all.</p></li>
+          <li><button class="shot" type="button" data-src="pics/work/ra-seraph.jpg" data-type="image" data-caption="Seraph" aria-label="Open the picture: Seraph"><img src="pics/work/ra-seraph.jpg" alt="The Seraph, an aircraft with a large ring on top" width="960" height="720" loading="lazy"></button><h3>Seraph</h3><p>An aircraft with a beam weapon and a turning ring.</p></li>
+          <li><button class="shot" type="button" data-src="pics/work/ra-tempest.jpg" data-type="image" data-caption="Tempest" aria-label="Open the picture: Tempest"><img src="pics/work/ra-tempest.jpg" alt="The Tempest, an aircraft with wide curved wings" width="960" height="720" loading="lazy"></button><h3>Tempest</h3><p>Sends out eight small missiles at a time.</p></li>
+          <li><button class="shot" type="button" data-src="pics/work/ra-nova.jpg" data-type="image" data-caption="Nova" aria-label="Open the picture: Nova"><img src="pics/work/ra-nova.jpg" alt="The Nova, a ring shaped aircraft with a pyramid in the middle" width="960" height="720" loading="lazy"></button><h3>Nova</h3><p>Flies over its target and drops an orb.</p></li>
+          <li><button class="shot" type="button" data-src="pics/work/ra-doomsayer.png" data-type="image" data-caption="Doomsayer, one of the 301 small pictures the soldier is made of" aria-label="Open the picture: Doomsayer, one of the 301 small pictures the soldier is made of"><img src="pics/work/ra-doomsayer.png" alt="A small soldier made of pixels, holding up a burning flare" width="960" height="720" loading="lazy"></button><h3>Doomsayer</h3><p>A soldier who calls in a strike with a flare.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="story-sec moving">
+      <div class="wrap">
+        <h2>Buildings that move</h2>
+        <div class="prose"><p>I also put new buildings in the middle of one map. They belong to nobody until a player sends an engineer in. Each one is a short animation, drawn by script in the game's own colours.</p></div>
+        <ul class="four">
+          <li><img src="pics/work/ra-reactor.webp" data-still="pics/work/ra-reactor.png" alt="A reactor with rings that turn around a glowing ball" width="549" height="483" loading="lazy"><h3>Helion Reactor</h3><p>Gives its owner power.</p></li>
+          <li><img src="pics/work/ra-radar.webp" data-still="pics/work/ra-radar.png" alt="A radar station with a large dish that turns" width="600" height="399" loading="lazy"><h3>Skywatch Array</h3><p>Uncovers the whole map.</p></li>
+          <li><img src="pics/work/ra-vault.webp" data-still="pics/work/ra-vault.png" alt="A vault with a golden dome and moving flags" width="528" height="360" loading="lazy"><h3>Black Vault</h3><p>Pays its owner 60 credits at a time.</p></li>
+          <li><img src="pics/work/ra-spire.webp" data-still="pics/work/ra-spire.png" alt="A tower with lightning climbing up its coils" width="411" height="375" loading="lazy"><h3>Stormspire</h3><p>Guards the middle with lightning.</p></li>
+        </ul>
+        <button class="motion-btn is-inline" type="button">Pause</button>
+        <figure class="wide">
+          <button class="shot" type="button" data-src="pics/work/ra-base.jpg" data-type="image" data-caption="A running game, November 24, 2026. The reactor, the radar, the vault and the firing tower are mine." aria-label="Open the picture: A running game, November 24, 2026"><img src="pics/work/ra-base.jpg" alt="The four buildings on the map in a running game, with the tower firing a bolt of lightning" width="1112" height="763" loading="lazy"></button>
+          <figcaption class="cap">The four buildings in a running game, November 24, 2026. The streets, the trees, the airfield and the oil derricks come with the game and the mod.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="story-sec">
+      <div class="wrap split">
+        <div>
+          <h2>The tower that shot too far</h2>
+          <div class="prose">
+            <p>When a tower is selected, the game draws a ring to show how far it can shoot. In this picture the bolt lands outside the ring. The ring stands for 8 cells, and the bolt hit 10.1 cells away.</p>
+            <p>The game's settings give a tower on high ground a bonus, but nothing in them says that the ring leaves it out. That was in the program code, where the range is checked and the ring is drawn. By that rule the farthest spot the tower could hit was 10.12 cells away.</p>
+            <p>One line in the tower's settings takes the bonus away. A script then worked out every spot around the tower. By its count, no ground outside the ring can be hit any more.</p>
+          </div>
+        </div>
+        <figure>
+          <button class="shot" type="button" data-src="pics/work/ra-range.png" data-type="image" data-caption="The bolt on the left lands outside the tower's ring. From a game on November 24, 2026." aria-label="Open the picture: The bolt on the left lands outside the tower's ring"><img src="pics/work/ra-range.png" alt="A tower inside a thin ring, with a bolt of lightning that lands outside it" width="1240" height="860" loading="lazy"></button>
+          <figcaption class="cap">The thin line is the tower's ring. The bolt lands to the left of it.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="story-sec">
+      <div class="wrap">
+        <h2>How I work on it</h2>
+        <div class="prose">
+          <p>I decide what a unit should be, play the game and report what is wrong. Claude Code, an AI coding tool, writes most of the scripts. What we find out goes into a guide, so the next unit starts from there.</p>
+          <p class="fineprint">Red Alert 2 and Yuri's Revenge belong to Electronic Arts. Mental Omega is made by the Mental Omega team. This is a fan project and has no connection to either of them.</p>
+        </div>
+        <div class="story-end">
+          <a class="btn btn-gold" href="index.html#work">Back to all work</a>
+          <a class="btn" href="mailto:hamzehemreish37@gmail.com">Email me</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>© 2026 Hamzeh Emreish</span>
+      <span class="who"><b>whoami</b> a builder who reads patch diffs for fun.</span>
+      <span class="key-hint">Press <kbd>/</kbd> to open a terminal.</span>
+    </div>
+  </footer>
+
+  <!-- Large view, opens when a picture or video is clicked -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Large view" aria-modal="true">
+    <div class="lightbox-backdrop" data-close></div>
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close the large view">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="lightbox-stage" id="lightbox-stage"></div>
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+
+  <!-- Terminal, opens with the / key -->
+  <div id="terminal-overlay" class="terminal-overlay" aria-hidden="true">
+    <div class="terminal-frame" role="dialog" aria-label="Terminal">
+      <div class="terminal-header">
+        <div class="terminal-title">visitor@hamzehemreish.com</div>
+        <button class="terminal-close" id="terminal-close" type="button" aria-label="Close the terminal">esc</button>
+      </div>
+      <div class="terminal-body" id="terminal-output">
+        <div class="terminal-line">Welcome. Type <span class="cmd-highlight">help</span> for commands. Try <span class="cmd-highlight">about</span>.</div>
+      </div>
+      <div class="terminal-input-line">
+        <span class="terminal-prompt">visitor@hamzehemreish.com:~$&nbsp;</span>
+        <input type="text" id="terminal-input" class="terminal-input" autocomplete="off" spellcheck="false" aria-label="Terminal command">
+      </div>
+    </div>
+  </div>
+
+  <script src="js/terminal.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

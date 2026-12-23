@@ -2,623 +2,332 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hamzeh Emreish | Security researcher & full-stack developer</title>
   <meta name="description" content="Security researcher and full-stack developer in New York. Bug bounty hunter on HackerOne, Bugcrowd, and Intigriti. CS graduate of CUNY Lehman.">
+  <meta name="theme-color" content="#0a0908">
+  <link rel="canonical" href="https://hamzehemreish.com/">
 
-  <meta property="og:title" content="Hamzeh Emreish | Security researcher & full-stack developer">
-  <meta property="og:description" content="Security research and full-stack systems. Based in New York.">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hamzeh Emreish">
+  <meta property="og:title" content="Hamzeh Emreish | Security researcher & full-stack developer">
+  <meta property="og:description" content="Security researcher and full-stack developer in New York. Bug bounty hunter on HackerOne, Bugcrowd, and Intigriti. CS graduate of CUNY Lehman.">
+  <meta property="og:url" content="https://hamzehemreish.com/">
+  <meta property="og:image" content="https://hamzehemreish.com/pics/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to the page</a>
 
-  <main class="main">
+  <header class="head" id="head">
+    <div class="wrap head-in">
+      <a class="brand" href="#top">Hamzeh Emreish</a>
+      <nav class="nav" id="nav" aria-label="Sections">
+        <a href="#work">Work</a>
+        <a href="#findings">Findings</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#about">About</a>
+        <a href="#reach">Contact</a>
+      </nav>
+      <a class="btn btn-gold btn-sm" href="Hamzeh_Emreish_Resume.pdf" download>Resume</a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
+  </header>
 
-    <!-- HERO ----------------------------------------------- -->
+  <main id="main">
+
     <section class="hero" id="top">
-      <div class="hero-grid">
+      <figure class="hero-photo"><img src="pics/hamzeh-photo.jpg" alt="Hamzeh Emreish at night with the Manhattan skyline behind" width="1024" height="768" fetchpriority="high"></figure>
+      <div class="wrap hero-in">
         <div class="hero-text">
-          <div class="hero-eyebrow">
-            <span class="eyebrow-mark">~</span>
-            <span class="eyebrow-text">Hamzeh Emreish</span>
-            <span class="eyebrow-dot"></span>
-            <span class="eyebrow-text">New York</span>
+          <h1>I take software apart and put it back together.</h1>
+          <p class="lead">Security researcher and full-stack builder in New York. Bug bounty research on HackerOne, Bugcrowd, and Intigriti, plus full-stack systems for real businesses. CS graduate of CUNY Lehman, May 2026.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="Hamzeh_Emreish_Resume.pdf" download>Download my resume</a>
+            <a class="btn" href="mailto:hamzehemreish37@gmail.com">Email me</a>
+            <a class="btn" href="https://github.com/sh4faq" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn" href="https://www.linkedin.com/in/hamzeh-emreish" target="_blank" rel="noopener">LinkedIn</a>
           </div>
-
-          <h1 class="hero-title">
-            Security <em>researcher</em><br>
-            &amp; full-stack <em>builder</em>.
-          </h1>
-
-          <p class="hero-pitch">
-            I take software apart and put it back together. Bug bounty research on HackerOne, Bugcrowd, and Intigriti, plus full-stack systems for real businesses. CS graduate of CUNY Lehman, May 2026.
+          <p class="cvp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5.5V12c0 5 3.5 8.7 8 10 4.500-1.300 8-5 8-10V5.500L12 2z"/><path d="m8.800 12 2.300 2.300 4.200-4.400"/></svg>
+            <span><strong>Anthropic Cyber Verification Program</strong>Approved for dual-use security research, May 14, 2026</span>
           </p>
-
-          <aside class="hero-verified" aria-label="Anthropic Cyber Verification Program: approved for dual-use security research">
-            <span class="verified-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 2 4 6v6c0 5.55 3.84 10.74 8 12 4.16-1.26 8-6.45 8-12V6l-8-4z"/>
-                <path d="m9 12 2 2 4-4"/>
-              </svg>
-            </span>
-            <div class="verified-body">
-              <span class="verified-title">Anthropic Cyber Verification Program</span>
-              <span class="verified-sub">Approved for dual-use security research &middot; May 14, 2026</span>
-            </div>
-          </aside>
-
-          <div class="hero-terminal" aria-label="Terminal-style profile note">
-            <p class="prompt-line"><span class="prompt-arrow">❯</span> <span class="prompt-cmd">whoami</span></p>
-            <p class="prompt-out">a builder who reads patch diffs for fun.</p>
-          </div>
         </div>
-
-        <figure class="hero-portrait" aria-hidden="true">
-          <div class="portrait-frame">
-            <img src="pics/hamzeh-photo.jpg" alt="Hamzeh Emreish, portrait" loading="eager"
-                 onerror="this.parentNode.classList.add('portrait-empty');this.style.display='none'">
-            <div class="portrait-grain"></div>
-            <div class="portrait-vignette"></div>
-          </div>
-          <figcaption class="portrait-caption">
-            <span class="caption-line"></span>
-            <span>NYC · 2026</span>
-          </figcaption>
-        </figure>
-      </div>
-
-      <ul class="hero-stats">
-        <li>
-          <span class="stat-num">11</span>
-          <span class="stat-label">bug bounty reports</span>
-        </li>
-        <li>
-          <span class="stat-num">15<span class="stat-suffix">+</span></span>
-          <span class="stat-label">projects built</span>
-        </li>
-        <li>
-          <span class="stat-num">4</span>
-          <span class="stat-label">credentials</span>
-        </li>
-        <li>
-          <span class="stat-num">5<span class="stat-suffix">y</span></span>
-          <span class="stat-label">writing code</span>
-        </li>
-      </ul>
-    </section>
-
-    <!-- SELECTED WORK -------------------------------------- -->
-    <section id="work" class="section">
-      <h2 class="section-title">Selected work</h2>
-
-      <ol class="entries entries--work">
-
-        <li class="entry">
-          <div class="entry-text">
-            <a class="entry-text-link" href="https://github.com/TriV3/MCP-Kali-Server/pull/5" target="_blank" rel="noopener">
-              <div class="entry-meta">
-                <span class="entry-year">2025</span>
-                <span class="entry-tag">Open source</span>
-              </div>
-              <h3 class="entry-title">MCP Kali Server</h3>
-              <p class="entry-desc">Added ten recon tools that an AI agent can call (Subfinder, Nuclei, Httpx, Arjun and others) to an open-source AI-pentesting framework, which took its security tools from 10 to 20, plus Claude Code support and setup guides. The maintainer reviewed pull request #5 and merged it.</p>
-              <p class="entry-tech">Python · Flask · MCP · Git</p>
-            </a>
-          </div>
-          <button class="entry-media" type="button"
-                  data-media-src="pics/MCP-server.mp4" data-media-type="video"
-                  data-caption="MCP Kali Server: Recon tools merged via PR #5"
-                  aria-label="Expand preview: MCP Kali Server">
-            <div class="media-frame">
-              <video autoplay loop muted playsinline preload="metadata">
-                <source src="pics/MCP-server.mp4" type="video/mp4">
-              </video>
-              <div class="media-grain"></div>
-              <div class="media-vignette"></div>
-              <span class="media-expand-badge" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H3v6"/><path d="M21 9V3h-6"/><path d="M3 15v6h6"/><path d="M15 21h6v-6"/></svg>
-                <span class="expand-text">Expand</span>
-              </span>
-            </div>
-          </button>
-        </li>
-
-        <li class="entry">
-          <div class="entry-text">
-            <a class="entry-text-link" href="https://github.com/sh4faq/burp-suite-api" target="_blank" rel="noopener">
-              <div class="entry-meta">
-                <span class="entry-year">2025</span>
-                <span class="entry-tag">Security tooling</span>
-              </div>
-              <h3 class="entry-title">Burp Suite Automation API</h3>
-              <p class="entry-desc">A Burp Suite extension with a small REST API on your own machine, so a script or an AI agent can read the proxy history, send requests to Repeater and Intruder, and manage scope.</p>
-              <p class="entry-tech">Python · Jython · Burp Extender API · REST</p>
-            </a>
-          </div>
-          <button class="entry-media" type="button"
-                  data-media-src="pics/burp-api.mp4" data-media-type="video"
-                  data-caption="Burp Suite Automation API: an AI agent using the extension over REST"
-                  aria-label="Expand preview: Burp Suite Automation API">
-            <div class="media-frame">
-              <video autoplay loop muted playsinline preload="metadata">
-                <source src="pics/burp-api.mp4" type="video/mp4">
-              </video>
-              <div class="media-grain"></div>
-              <div class="media-vignette"></div>
-              <span class="media-expand-badge" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H3v6"/><path d="M21 9V3h-6"/><path d="M3 15v6h6"/><path d="M15 21h6v-6"/></svg>
-                <span class="expand-text">Expand</span>
-              </span>
-            </div>
-          </button>
-        </li>
-
-        <li class="entry">
-          <div class="entry-text">
-            <a class="entry-text-link" href="https://github.com/sh4faq/fruit-ninja-web" target="_blank" rel="noopener">
-            <div class="entry-meta">
-              <span class="entry-year">2026</span>
-              <span class="entry-tag">Creative coding</span>
-            </div>
-            <h3 class="entry-title">Fruit Ninja, by hand</h3>
-            <p class="entry-desc">A full Fruit Ninja clone played with real fingers over a webcam. MediaPipe tracks your fingertips for slicing, and face tracking moves the 3D box behind the fruit as you move your head. About five thousand lines of plain JavaScript, HTML and CSS. Then I rebuilt it in Java for my Video Game Programming class, about 15,000 lines.</p>
-            <p class="entry-tech">JavaScript · Java · MediaPipe · Canvas2D · Computer vision</p>
-            </a>
-          </div>
-          <button class="entry-media" type="button"
-                  data-media-src="pics/fruit-ninja.mp4" data-media-type="video"
-                  data-caption="Fruit Ninja, by hand: hand-tracked slicing over a webcam"
-                  aria-label="Expand preview: Fruit Ninja by hand">
-            <div class="media-frame">
-              <video autoplay loop muted playsinline preload="metadata">
-                <source src="pics/fruit-ninja.mp4" type="video/mp4">
-              </video>
-              <div class="media-grain"></div>
-              <div class="media-vignette"></div>
-              <span class="media-expand-badge" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H3v6"/><path d="M21 9V3h-6"/><path d="M3 15v6h6"/><path d="M15 21h6v-6"/></svg>
-                <span class="expand-text">Expand</span>
-              </span>
-            </div>
-          </button>
-        </li>
-
-        <li class="entry">
-          <div class="entry-text">
-            <a class="entry-text-link" href="https://yonkerscarwashdetail.com" target="_blank" rel="noopener">
-              <div class="entry-meta">
-                <span class="entry-year">2025 to 2026</span>
-                <span class="entry-tag">Product</span>
-              </div>
-              <h3 class="entry-title">Yonkers Car Wash</h3>
-              <p class="entry-desc">Website for a family car wash. Three-step Unlimited signup with a live monthly total, Netlify Forms, careers and review pages. Membership renewals up 35 percent. Rebuilt in October 2026. I also run the remote monitoring of the shop over Tailscale.</p>
-              <p class="entry-tech">HTML · CSS · JS · Netlify · Tailscale · RDP/VNC</p>
-            </a>
-          </div>
-          <button class="entry-media" type="button"
-                  data-media-src="pics/yonkers-wash.mp4" data-media-type="video"
-                  data-caption="Yonkers Car Wash: the website and its Unlimited signup"
-                  aria-label="Expand preview: Yonkers Car Wash">
-            <div class="media-frame">
-              <video autoplay loop muted playsinline preload="metadata">
-                <source src="pics/yonkers-wash.mp4" type="video/mp4">
-              </video>
-              <div class="media-grain"></div>
-              <div class="media-vignette"></div>
-              <span class="media-expand-badge" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H3v6"/><path d="M21 9V3h-6"/><path d="M3 15v6h6"/><path d="M15 21h6v-6"/></svg>
-                <span class="expand-text">Expand</span>
-              </span>
-            </div>
-          </button>
-        </li>
-
-        <li class="entry">
-          <div class="entry-text">
-            <a class="entry-text-link" href="https://holisticwholesomehabits.com/" target="_blank" rel="noopener">
-              <div class="entry-meta">
-                <span class="entry-year">2025</span>
-                <span class="entry-tag">Product</span>
-              </div>
-              <h3 class="entry-title">Wholesome Habits</h3>
-              <p class="entry-desc">Nutrition consulting site for a holistic wellness coach. Glassmorphism UI with 3D tilt cards on hover, cursor-tracked highlight effects, and smooth scroll throughout, plus an FAQ and a contact form for asking about a consultation.</p>
-              <p class="entry-tech">React · JavaScript · CSS3</p>
-            </a>
-          </div>
-          <button class="entry-media" type="button"
-                  data-media-src="pics/wholesome-habits.mp4" data-media-type="video"
-                  data-caption="Wholesome Habits: Glassmorphism nutrition consulting site"
-                  aria-label="Expand preview: Wholesome Habits">
-            <div class="media-frame">
-              <video autoplay loop muted playsinline preload="metadata">
-                <source src="pics/wholesome-habits.mp4" type="video/mp4">
-              </video>
-              <div class="media-grain"></div>
-              <div class="media-vignette"></div>
-              <span class="media-expand-badge" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H3v6"/><path d="M21 9V3h-6"/><path d="M3 15v6h6"/><path d="M15 21h6v-6"/></svg>
-                <span class="expand-text">Expand</span>
-              </span>
-            </div>
-          </button>
-        </li>
-
-        <li class="entry">
-          <div class="entry-text">
-            <div class="entry-meta">
-              <span class="entry-year">2025</span>
-              <span class="entry-tag">Reverse engineering</span>
-            </div>
-            <h3 class="entry-title">Flash MMO protocol</h3>
-            <p class="entry-desc">Took apart a multiplayer Flash game's network stack: SmartFoxServer protocol via Wireshark, SWF in JPEXS, the native client in Ghidra. Found a client-side anti-cheat bypass: MD5 with a hardcoded salt.</p>
-            <p class="entry-tech">Wireshark · Ghidra · JPEXS · Cheat Engine</p>
-          </div>
-          <button class="entry-media" type="button"
-                  data-media-src="pics/flash-mmo-ghidra.png" data-media-type="image"
-                  data-caption="Flash MMO: Ghidra disassembly of the game client"
-                  aria-label="Expand preview: Flash MMO Ghidra view">
-            <div class="media-frame">
-              <img src="pics/flash-mmo-ghidra.png" alt="Ghidra disassembly of the Flash MMO game client">
-              <div class="media-grain"></div>
-              <div class="media-vignette"></div>
-              <span class="media-expand-badge" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H3v6"/><path d="M21 9V3h-6"/><path d="M3 15v6h6"/><path d="M15 21h6v-6"/></svg>
-                <span class="expand-text">Expand</span>
-              </span>
-            </div>
-          </button>
-        </li>
-
-        <li class="entry">
-          <div class="entry-text">
-                          <div class="entry-meta">
-                <span class="entry-year">2025 to 2026</span>
-                <span class="entry-tag">Reverse engineering</span>
-              </div>
-              <h3 class="entry-title">Game asset RE toolkit</h3>
-              <p class="entry-desc">Worked through Red Alert 2's old voxel files in hex dumps, then wrote a Blender exporter, Python tools that convert and check models, and a guide that takes a new unit from 3D model to the game. My own tanks run in it now.</p>
-              <p class="entry-tech">Python · Blender API · Hex editing</p>
-            
-          </div>
-          <button class="entry-media" type="button"
-                  data-media-src="pics/game-asset-re.png" data-media-type="image"
-                  data-caption="Game asset RE toolkit: a converted tank open in HVA Builder and Voxel Viewer"
-                  aria-label="Expand preview: Game asset RE toolkit">
-            <div class="media-frame">
-              <img src="pics/game-asset-re.png" alt="A Red Alert 2 tank model open in HVA Builder and Voxel Viewer">
-              <div class="media-grain"></div>
-              <div class="media-vignette"></div>
-              <span class="media-expand-badge" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H3v6"/><path d="M21 9V3h-6"/><path d="M3 15v6h6"/><path d="M15 21h6v-6"/></svg>
-                <span class="expand-text">Expand</span>
-              </span>
-            </div>
-          </button>
-        </li>
-
-        <li class="entry">
-          <div class="entry-text">
-            <a class="entry-text-link" href="https://github.com/sh4faq/Full-Stack-PERN-App" target="_blank" rel="noopener">
-              <div class="entry-meta">
-                <span class="entry-year">2025</span>
-                <span class="entry-tag">Full-stack</span>
-              </div>
-              <h3 class="entry-title">Full-stack merchant system</h3>
-              <p class="entry-desc">A full-stack app for managing merchants, with search, sorting, CSV import and export, bulk actions, undo and dark mode. Built end to end to learn the stack.</p>
-              <p class="entry-tech">React · Node.js · Express · PostgreSQL</p>
-            </a>
-          </div>
-          <button class="entry-media" type="button"
-                  data-media-src="pics/merchant-system.mp4" data-media-type="video"
-                  data-caption="Full-stack merchant system: React, Express and PostgreSQL"
-                  aria-label="Expand preview: Full-stack merchant system">
-            <div class="media-frame">
-              <video autoplay loop muted playsinline preload="metadata">
-                <source src="pics/merchant-system.mp4" type="video/mp4">
-              </video>
-              <div class="media-grain"></div>
-              <div class="media-vignette"></div>
-              <span class="media-expand-badge" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H3v6"/><path d="M21 9V3h-6"/><path d="M3 15v6h6"/><path d="M15 21h6v-6"/></svg>
-                <span class="expand-text">Expand</span>
-              </span>
-            </div>
-          </button>
-        </li>
-
-        <li class="entry">
-          <div class="entry-text">
-            <div class="entry-meta">
-              <span class="entry-year">2026</span>
-              <span class="entry-tag">Creative coding</span>
-            </div>
-            <h3 class="entry-title">Point-cloud hand destruction</h3>
-            <p class="entry-desc">A 3D point cloud in TouchDesigner that you destroy with your hands. MediaPipe tracks the wrist; particles explode outward with noise displacement; a color wave sweeps through. Move your hand back and the form reassembles.</p>
-            <p class="entry-tech">TouchDesigner · MediaPipe · GLSL · Real-time VFX</p>
-          </div>
-          <button class="entry-media" type="button"
-                  data-media-src="pics/touchdesigner-pointcloud.mp4" data-media-type="video"
-                  data-caption="Point-cloud hand destruction: gesture-driven VFX in TouchDesigner"
-                  aria-label="Expand preview: Point-cloud hand destruction">
-            <div class="media-frame">
-              <video autoplay loop muted playsinline preload="metadata">
-                <source src="pics/touchdesigner-pointcloud.mp4" type="video/mp4">
-              </video>
-              <div class="media-grain"></div>
-              <div class="media-vignette"></div>
-              <span class="media-expand-badge" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H3v6"/><path d="M21 9V3h-6"/><path d="M3 15v6h6"/><path d="M15 21h6v-6"/></svg>
-                <span class="expand-text">Expand</span>
-              </span>
-            </div>
-          </button>
-        </li>
-
-      </ol>
-
-      <p class="section-after">
-        More on <a href="https://github.com/sh4faq" target="_blank" rel="noopener">GitHub</a>.
-      </p>
-    </section>
-
-    <!-- FINDINGS ------------------------------------------- -->
-    <section id="findings" class="section">
-      <div class="section-header">
-        <h2 class="section-title">Findings</h2>
-        <ul class="platform-chips" aria-label="Bug bounty platforms I report on">
-          <li class="platform-chip platform-chip--hackerone" aria-label="HackerOne">
-            <img src="https://cdn.simpleicons.org/hackerone/ffffff" alt="HackerOne" width="38" height="38" loading="lazy">
-          </li>
-          <li class="platform-chip platform-chip--bugcrowd" aria-label="Bugcrowd">
-            <img src="https://cdn.simpleicons.org/bugcrowd/ffffff" alt="Bugcrowd" width="38" height="38" loading="lazy">
-          </li>
-          <li class="platform-chip platform-chip--intigriti" aria-label="Intigriti">
-            <img src="https://cdn.simpleicons.org/intigriti/ffffff" alt="Intigriti" width="38" height="38" loading="lazy">
-          </li>
-        </ul>
-      </div>
-      <p class="section-intro">
-        Company names are left out on purpose.
-      </p>
-
-      <ol class="entries">
-
-        <li class="entry finding">
-          <p class="finding-meta"><span class="finding-type">Monitoring &amp; observability</span></p>
-          <h3 class="finding-title">Parser allowlist bypass in the SQL expression engine</h3>
-          <p class="finding-desc">The fix for CVE-2026-27876 only guarded one of five AST fields skipped by vitess <code>walkSubtree</code> (<code>Into</code>); <code>load_file()</code> inside an <code>ORDER BY</code> clause reaches arbitrary files on disk. Same primitive class as CVE-2024-9264.</p>
-        </li>
-
-        <li class="entry finding">
-          <p class="finding-meta"><span class="finding-type">Crypto platform</span></p>
-          <h3 class="finding-title">Email injection in a contact form</h3>
-          <p class="finding-desc">The form could be made to send mail from the platform's own domain, so it passed SPF, DKIM and DMARC like a real company email. Reported with a working proof and a suggested fix.</p>
-        </li>
-
-        <li class="entry finding">
-          <p class="finding-meta"><span class="finding-type">Crypto platform</span></p>
-          <h3 class="finding-title">Admin user enumeration via Cognito ForgotPassword</h3>
-          <p class="finding-desc">Unauthenticated GraphQL query leaks the admin <code>client_id</code>; Cognito's ForgotPassword endpoint returns distinct responses for valid versus invalid usernames (<code>CodeDeliveryDetails</code> vs <code>UserNotFoundException</code>), enabling admin email enumeration with a first-letter leak in the destination field.</p>
-        </li>
-
-        <li class="entry finding">
-          <p class="finding-meta"><span class="finding-type">Fitness tracking app</span></p>
-          <h3 class="finding-title">OAuth token exposure on the public authorize page</h3>
-          <p class="finding-desc">Access tokens embedded in <code>window.__STATE__</code> on the public OAuth authorize page enabled authentication bypass with a confirmed change to a test account (<code>PUT</code> to a user resource returned <code>200 OK</code>, <code>first_name</code> modified).</p>
-        </li>
-
-        <li class="entry finding">
-          <p class="finding-meta"><span class="finding-type">Domain registry</span></p>
-          <h3 class="finding-title">Hardcoded production API credentials in a public JS config</h3>
-          <p class="finding-desc">Production API credentials hardcoded in a publicly-accessible JavaScript config on the provider's domain-suggestion product, granting unauthenticated access to all seven backend API endpoints.</p>
-        </li>
-
-      </ol>
-    </section>
-
-    <!-- EXPERIENCE ----------------------------------------- -->
-    <section id="experience" class="section">
-      <h2 class="section-title">Experience</h2>
-
-      <ol class="entries">
-
-        <li class="entry experience">
-          <div class="entry-text">
-            <div class="entry-meta">
-              <span class="entry-year">Nov 2023 to Present</span>
-            </div>
-            <h3 class="entry-title">Equinox · Front Desk Associate and Manager on Duty</h3>
-            <p class="entry-sub">Mamaroneck and Scarsdale, NY. Front Desk Associate at Mamaroneck from November 2023. Manager on Duty at Scarsdale, December 2025 to August 2026. Front Desk Associate at Mamaroneck again since September 2026.</p>
-            <ul class="experience-points">
-              <li>As Manager on Duty, ran the club when managers were out and joined General Manager strategy meetings on retention and staff performance.</li>
-              <li>Rebuilt the front desk schedule and shift structure, bringing a labor budget overrun back to zero within three months.</li>
-              <li>Handled first line tech problems at the club: BitLocker recovery with IT, Windows, printers.</li>
-              <li>Caught a member using someone else's account for nearly a month from a photo ID mismatch, and escalated it to the GM.</li>
-              <li>Trained and onboarded 10+ team members, cross trained in the Pro Shop, and covered shifts at the Hudson Yards and Printing House clubs.</li>
-            </ul>
-          </div>
-        </li>
-
-        <li class="entry experience entry--with-media">
-          <div class="entry-text">
-            <div class="entry-meta">
-              <span class="entry-year">June 2025 to Present</span>
-            </div>
-            <h3 class="entry-title">Yonkers Car Wash · Family Business</h3>
-            <p class="entry-sub">Yonkers, NY. Built the website and run the remote infrastructure.</p>
-            <ul class="experience-points">
-              <li>Website with online membership signup, a new point of sale system on Odoo in a phased cutover, and remote monitoring over Tailscale.</li>
-            </ul>
-          </div>
-          <button class="entry-media" type="button"
-                  data-media-src="pics/yonkers-carwash.jpg" data-media-type="image"
-                  data-caption="Yonkers Car Wash · Yonkers, NY"
-                  aria-label="Expand preview: Yonkers Car Wash storefront">
-            <div class="media-frame media-frame--portrait">
-              <img src="pics/yonkers-carwash.jpg" alt="Two luxury cars at the Yonkers Car Wash storefront under the CAR WASH signs">
-              <div class="media-grain"></div>
-              <div class="media-vignette"></div>
-              <span class="media-expand-badge" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H3v6"/><path d="M21 9V3h-6"/><path d="M3 15v6h6"/><path d="M15 21h6v-6"/></svg>
-                <span class="expand-text">Expand</span>
-              </span>
-            </div>
-          </button>
-        </li>
-
-        <li class="entry experience entry--with-media">
-          <div class="entry-text">
-            <div class="entry-meta">
-              <span class="entry-year">2023 to Feb 2025</span>
-            </div>
-            <h3 class="entry-title">Central Deli &amp; Convenience · Co-owner</h3>
-            <p class="entry-sub">Mamaroneck, NY.</p>
-            <ul class="experience-points">
-              <li>Hired and trained a team of seven; established service standards.</li>
-              <li>Owned finances: expense tracking, overhead, profit, forecasting in Excel.</li>
-              <li>Food safety, inventory, and quality control.</li>
-              <li>Designed the full in-store menu and the digital TV menus from scratch.</li>
-            </ul>
-          </div>
-          <button class="entry-media" type="button"
-                  data-media-src="pics/central-deli-menu.jpg" data-media-type="image"
-                  data-caption="Central Deli &amp; Convenience · Menu I designed (also adjusted for in-store TV menus)"
-                  aria-label="Expand preview: Central Deli menu design">
-            <div class="media-frame">
-              <img src="pics/central-deli-menu.jpg" alt="Central Deli menu showing breakfast, sandwiches, bagels, omelets, platters, coffee, and bakery sections with illustrated food items">
-              <div class="media-grain"></div>
-              <div class="media-vignette"></div>
-              <span class="media-expand-badge" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H3v6"/><path d="M21 9V3h-6"/><path d="M3 15v6h6"/><path d="M15 21h6v-6"/></svg>
-                <span class="expand-text">Expand</span>
-              </span>
-            </div>
-          </button>
-        </li>
-
-      </ol>
-    </section>
-
-    <!-- EDUCATION + CREDENTIALS ---------------------------- -->
-    <section id="education" class="section">
-      <h2 class="section-title">Education &amp; credentials</h2>
-
-      <ul class="education-list">
-        <li>
-          <strong>CUNY Lehman College</strong>, B.S. Computer Science (Artificial Intelligence), GPA 3.49, Dean's List, May 2026.<br>
-          <span class="muted">Data structures, full-stack web, AI, machine learning, robotics, discrete math, vector calculus, probability.</span>
-        </li>
-        <li>
-          <strong>SUNY Westchester CC</strong>, Computer Science, 2021 to 2023, transferred to Lehman.
-        </li>
-        <li>
-          <strong>Self-directed cybersecurity</strong>, 2022 to present. CTFs, HackTheBox and bug bounty programs.
-        </li>
-      </ul>
-
-      <ul class="credentials-list">
-        <li><span class="check">✓</span> Anthropic Cyber Verification Program <span class="cred-meta">Approved for dual-use security research · May 14, 2026</span></li>
-        <li><span class="check">✓</span> CompTIA Security+ <span class="cred-meta">SY0-701 · July 26, 2024</span></li>
-        <li><span class="check">✓</span> Google Cybersecurity Professional Certificate <span class="cred-meta">August 5, 2024</span></li>
-        <li><span class="check">✓</span> CodePath Intermediate Cybersecurity, with Honors <span class="cred-meta">Fall 2024</span></li>
-      </ul>
-    </section>
-
-    <!-- ABOUT ---------------------------------------------- -->
-    <section id="about" class="section">
-      <h2 class="section-title">About</h2>
-
-      <div class="about-body">
-        <p>Based in New York. English at work, Arabic at home. I've been writing code since 2021, and most of it has come from being annoyed at someone else's software.</p>
-
-        <p>Burp Suite was a GUI; I wrote an API on top of it. Recon was getting repetitive, so I added ten tools to MCP Kali Server and let an AI run them for me. The maintainer reviewed it and merged. I wanted my own tanks in Red Alert 2, so I spent a weekend in hex dumps of its voxel files and came out with a Blender exporter. In December I got a root shell on my own security camera recorder through its serial port. None of this was assigned. I just don't like waiting.</p>
-
-        <p>Finished CS at CUNY Lehman in May 2026. I read disassembly for fun and write CRUD apps for money. People keep asking me which side I want to be on. So far the answer is yes.</p>
-
-        <p class="about-stack">
-          <strong>Daily drivers:</strong>
-          Python · JavaScript · Bash · Java · React · Node.js · Express · PostgreSQL.
-          <strong>Security:</strong>
-          Burp Suite · Ghidra · Cheat Engine · Wireshark · Nmap · SQLMap · Hydra · John the Ripper · Metasploit · SNORT · Splunk · Auditd · subfinder · httpx · nuclei · ffuf · gobuster · arjun · subzy · waybackurls · Shodan.
-          <strong>Infrastructure:</strong>
-          Proxmox · Docker · VMware · Hyper-V · Tailscale · RDP/VNC · Active Directory · TCP/IP · DNS · Group Policy.
-        </p>
       </div>
     </section>
 
-    <!-- REACH ---------------------------------------------- -->
-    <section id="reach" class="section">
-      <h2 class="section-title">Reach</h2>
-
-      <ul class="reach-list">
-        <li>
-          <span class="reach-key">email</span>
-          <a href="mailto:hamzehemreish37@gmail.com">hamzehemreish37@gmail.com</a>
-        </li>
-        <li>
-          <span class="reach-key">github</span>
-          <a href="https://github.com/sh4faq" target="_blank" rel="noopener">github.com/sh4faq</a>
-        </li>
-        <li>
-          <span class="reach-key">linkedin</span>
-          <a href="https://www.linkedin.com/in/hamzeh-emreish" target="_blank" rel="noopener">linkedin.com/in/hamzeh-emreish</a>
-        </li>
-        <li>
-          <span class="reach-key">resume</span>
-          <a href="Hamzeh_Emreish_Resume.pdf" download>Hamzeh_Emreish_Resume.pdf</a>
-        </li>
+    <div class="facts">
+      <ul class="wrap">
+        <li><b>11</b><span>bug bounty reports</span></li>
+        <li><b>15+</b><span>projects built</span></li>
+        <li><b>4</b><span>credentials</span></li>
+        <li><b>5</b><span>years writing code</span></li>
       </ul>
+    </div>
+
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section-top"><h2>Selected work</h2></div>
+
+        <article class="feat feat-tank">
+          <div class="feat-text">
+            <h3>My own tanks in Red Alert 2</h3>
+            <p class="feat-kind">Reverse engineering, 2025 to 2026</p>
+            <p class="desc">Worked through Red Alert 2's old voxel files in hex dumps, then made a Blender exporter, Python tools that convert and check models, and a guide that takes a new unit all the way into the game. My own tanks run in it now.</p>
+            <p class="tech">Python, Blender API, Hex editing</p>
+            <p class="feat-links"><a class="btn" href="red-alert.html">See how it works</a></p>
+          </div>
+          <div class="tank">
+            <video class="loop" muted loop playsinline preload="metadata" poster="pics/work/tank-loop.jpg" width="1440" height="900" aria-label="One of my tanks turning. The turret lifts off the hull and settles back."><source src="pics/work/tank-loop.mp4" type="video/mp4"></video>
+            <button class="motion-btn" type="button">Pause</button>
+          </div>
+          <div class="stills">
+            <a class="shot" href="red-alert.html" aria-label="How the voxel file is laid out"><span class="hexmini" aria-hidden="true"><span class="hl"><i>0000</i><b class="on">56</b><b class="on">6F</b><b class="on">78</b><b class="on">65</b><b class="on">6C</b><b class="on">20</b><b class="on">41</b><b class="on">6E</b><em>Voxel An</em></span><span class="hl"><i>0008</i><b class="on">69</b><b class="on">6D</b><b class="on">61</b><b class="on">74</b><b class="on">69</b><b class="on">6F</b><b class="on">6E</b><b>00</b><em>imation.</em></span><span class="hl"><i>0010</i><b>01</b><b>00</b><b>00</b><b>00</b><b>01</b><b>00</b><b>00</b><b>00</b><em>........</em></span><span class="hl"><i>0018</i><b>01</b><b>00</b><b>00</b><b>00</b><b>68</b><b>83</b><b>01</b><b>00</b><em>....h...</em></span><span class="hl"><i>0020</i><b class="tm">10</b><b class="tm">1F</b><b>00</b><b>00</b><b>00</b><b>AB</b><b>00</b><b>AB</b><em>........</em></span><span class="hl"><i>0028</i><b>00</b><b>AB</b><b>AB</b><b>00</b><b>AB</b><b>00</b><b>57</b><b>FF</b><em>......W.</em></span><span class="hl"><i>0030</i><b>57</b><b>FF</b><b>FF</b><b>57</b><b>FF</b><b>57</b><b>57</b><b>AB</b><em>W..W.WW.</em></span><span class="hl"><i>0038</i><b>57</b><b>00</b><b>AB</b><b>00</b><b>00</b><b>57</b><b>FF</b><b>FF</b><em>W....W..</em></span><span class="hl"><i>0040</i><b>53</b><b>53</b><b>FF</b><b>00</b><b>00</b><b>AB</b><b>00</b><b>00</b><em>SS......</em></span><span class="hl"><i>0048</i><b>00</b><b>57</b><b>57</b><b>57</b><b>AB</b><b>AB</b><b>AB</b><b>FF</b><em>.WWW....</em></span><span class="hl"><i>0050</i><b>FF</b><b>FF</b><b>FF</b><b>00</b><b>00</b><b>EF</b><b>00</b><b>00</b><em>........</em></span></span></a>
+            <button class="shot" type="button" data-src="pics/work/ra-group.jpg" data-type="image" data-caption="Seven of my units, drawn from the same files the game loads" aria-label="Open the picture: seven of my units"><img src="pics/work/ra-group.jpg" alt="Four tanks and three aircraft built from small cubes" width="2400" height="1200" loading="lazy"></button>
+            <button class="shot" type="button" data-src="pics/work/ra-base.jpg" data-type="image" data-caption="Red Alert 2 with the Mental Omega mod, November 24, 2026. The reactor, the radar, the vault and the firing tower are mine." aria-label="Open the picture: my buildings in the game"><img src="pics/work/ra-storm.png" alt="My lightning tower firing a bolt in the running game" width="800" height="800" loading="lazy"></button>
+          </div>
+        </article>
+
+        <article class="feat feat-board">
+          <div class="board">
+            <div class="board-pic">
+              <button class="shot" type="button" data-src="pics/work/recorder-board.jpg" data-type="image" data-caption="The recorder's board, with the four pin serial port in the lower left corner" aria-label="Open the picture: the recorder's board"><img src="pics/work/recorder-board.jpg" alt="Close view of the circuit board inside a security camera recorder" width="1520" height="860" loading="lazy"></button>
+              <svg class="marks" viewBox="0 0 1520 860" aria-hidden="true"><circle class="halo" cx="107" cy="655" r="88"/><circle class="ring" cx="107" cy="655" r="88"/></svg>
+              <span class="pin is-key" style="left:13.600%;top:67.500%" aria-hidden="true">1</span>
+              <span class="pin" style="left:68%;top:21%" aria-hidden="true">2</span>
+              <span class="pin" style="left:47.700%;top:27.500%" aria-hidden="true">3</span>
+              <span class="pin" style="left:48%;top:75%" aria-hidden="true">4</span>
+            </div>
+            <ul class="pin-key">
+              <li><b>1</b>Serial port, four pins</li>
+              <li><b>2</b>Main chip, under the heat sink</li>
+              <li><b>3</b>Memory</li>
+              <li><b>4</b>Drive ports</li>
+            </ul>
+          </div>
+          <div class="feat-text">
+            <h3>Inside my own camera recorder</h3>
+            <p class="feat-kind">Hardware, December 2026</p>
+            <p class="desc">In December I got a root shell on my own security camera recorder through its serial port. The recorder is mine, and a restart put it back to normal.</p>
+            <p class="tech">Serial console, embedded Linux</p>
+          </div>
+        </article>
+
+        <article class="feat feat-wash">
+          <div class="feat-text">
+            <h3>Yonkers Car Wash</h3>
+            <p class="feat-kind">Product, 2025 to 2026</p>
+            <p class="desc">Website for a family car wash. Three-step Unlimited signup with a live monthly total, Netlify Forms, careers and review pages. Membership renewals up 35 percent. Rebuilt in October 2026. I also run the remote monitoring of the shop over Tailscale.</p>
+            <p class="tech">HTML, CSS, JS, Netlify, Tailscale, RDP/VNC</p>
+            <p class="feat-links"><a class="btn" href="https://yonkerscarwashdetail.com" target="_blank" rel="noopener">Visit the site</a></p>
+          </div>
+          <div class="wash">
+            <button class="shot" type="button" data-src="pics/yonkers-wash.mp4" data-type="video" data-caption="Yonkers Car Wash: the website and its Unlimited signup" aria-label="Play the video: Yonkers Car Wash"><img src="pics/work/carwash-site.jpg" alt="Home page of the Yonkers Car Wash website" width="1800" height="1030" loading="lazy"><span class="play"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1v10l9-5z" fill="currentColor"/></svg>Play 0:15</span></button>
+            <p class="cap">The website, rebuilt in October 2026.</p>
+            <button class="shot is-reg" type="button" data-src="pics/work/register.jpg" data-type="image" data-caption="The new register screen, built on Odoo. Prices are taken out of this picture." aria-label="Open the picture: the new register screen"><img src="pics/work/register.jpg" alt="Register screen with wash buttons, a number pad and a cart" width="1600" height="1030" loading="lazy"></button>
+            <p class="cap">The new register screen, built on Odoo. Prices are taken out of this picture.</p>
+          </div>
+        </article>
+
+        <div class="grid">
+        <article class="card">
+          <button class="shot" type="button" data-src="pics/MCP-server.mp4" data-type="video" data-caption="MCP Kali Server: Recon tools merged via PR #5" aria-label="Play the video: MCP Kali Server"><span class="diff" aria-hidden="true"><span class="diff-top"><b>Merged</b><span>Pull request 5, December 15, 2025</span></span><span class="diff-body"><span class="dl"><span><i>def</i> tools_subfinder<i>(...)</i></span></span><span class="dl"><span><i>def</i> tools_httpx<i>(...)</i></span></span><span class="dl"><span><i>def</i> tools_nuclei<i>(...)</i></span></span><span class="dl"><span><i>def</i> tools_arjun<i>(...)</i></span></span><span class="dl"><span><i>def</i> tools_fierce<i>(...)</i></span></span><span class="dl"><span><i>def</i> tools_byp4xx<i>(...)</i></span></span><span class="dl"><span><i>def</i> tools_subzy<i>(...)</i></span></span><span class="dl"><span><i>def</i> tools_assetfinder<i>(...)</i></span></span><span class="dl"><span><i>def</i> tools_waybackurls<i>(...)</i></span></span><span class="dl"><span><i>def</i> search_shodan<i>(...)</i></span></span></span></span><span class="play is-right"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1v10l9-5z" fill="currentColor"/></svg>Play 0:36</span></button>
+          <h3><a href="https://github.com/TriV3/MCP-Kali-Server/pull/5" target="_blank" rel="noopener">MCP Kali Server</a></h3>
+          <p class="card-kind">Open source, 2025</p>
+          <p class="desc">Added ten recon tools that an AI agent can call (Subfinder, Nuclei, Httpx, Arjun and others) to an open-source AI-pentesting framework, which took its security tools from 10 to 20, plus Claude Code support and setup guides. The maintainer reviewed pull request #5 and merged it.</p>
+          <p class="tech">Python, Flask, MCP, Git</p>
+        </article>
+        <article class="card">
+          <button class="shot" type="button" data-src="pics/burp-api.mp4" data-type="video" data-caption="Burp Suite Automation API: an AI agent using the extension over REST" aria-label="Play the video: Burp Suite Automation API"><span class="api"><svg viewBox="0 0 800 500" role="img" aria-labelledby="api-title api-desc"><title id="api-title">How the extension is used</title><desc id="api-desc">A script or an AI agent calls the extension's REST API on the same machine, and the extension works Burp Suite.</desc>
+<g font-family="Inter, sans-serif" text-anchor="middle"><g fill="none" stroke="#978e7e" stroke-width="2"><path d="M400 143v50"/><path d="M400 293v50"/></g><g fill="#978e7e"><path d="M393 190h14l-7 12z"/><path d="M393 340h14l-7 12z"/></g>
+<rect x="200" y="55" width="400" height="88" rx="6" fill="#1a1613" stroke="#4a443b"/><text x="400" y="107" font-size="25" font-weight="600" fill="#f5f0e8">Your script or AI agent</text>
+<rect x="200" y="205" width="400" height="88" rx="6" fill="#c8a96a"/><text x="400" y="244" font-size="25" font-weight="600" fill="#17120a">REST API</text><text x="400" y="273" font-size="19" fill="#17120a">on your own machine</text>
+<rect x="200" y="355" width="400" height="88" rx="6" fill="#1a1613" stroke="#4a443b"/><text x="400" y="394" font-size="25" font-weight="600" fill="#f5f0e8">Burp Suite</text><text x="400" y="423" font-size="19" fill="#b3ab9a">history, Repeater, Intruder, scope</text></g></svg></span><span class="play is-right"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1v10l9-5z" fill="currentColor"/></svg>Play 0:12</span></button>
+          <h3><a href="https://github.com/sh4faq/burp-suite-api" target="_blank" rel="noopener">Burp Suite Automation API</a></h3>
+          <p class="card-kind">Security tooling, 2025</p>
+          <p class="desc">A Burp Suite extension with a small REST API on your own machine, so a script or an AI agent can read the proxy history, send requests to Repeater and Intruder, and manage scope.</p>
+          <p class="tech">Python, Jython, Burp Extender API, REST</p>
+        </article>
+        <article class="card is-small">
+          <button class="shot" type="button" data-src="pics/flash-mmo-ghidra.png" data-type="image" data-caption="Flash MMO: Ghidra disassembly of the game client" aria-label="Open the picture: Flash MMO protocol"><img src="pics/work/flash-mmo.jpg" alt="Part of the game client open in Ghidra, with one function and its assembly" width="1520" height="950" loading="lazy"></button>
+          <h3>Flash MMO protocol</h3>
+          <p class="card-kind">Reverse engineering, 2025</p>
+          <p class="desc">Took apart a multiplayer Flash game's network stack: SmartFoxServer protocol via Wireshark, SWF in JPEXS, the native client in Ghidra. Found a client-side anti-cheat bypass: MD5 with a hardcoded salt.</p>
+          <p class="tech">Wireshark, Ghidra, JPEXS, Cheat Engine</p>
+        </article>
+        <article class="card is-small">
+          <button class="shot" type="button" data-src="pics/fruit-ninja.mp4" data-type="video" data-caption="Fruit Ninja, by hand: hand-tracked slicing over a webcam" aria-label="Play the video: Fruit Ninja, by hand"><img src="pics/work/fruit-ninja.jpg" alt="The game running, with sliced fruit, a three fruit combo and the tracked hand in a small webcam picture" width="1200" height="750" loading="lazy"><span class="play"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1v10l9-5z" fill="currentColor"/></svg>Play 0:33</span></button>
+          <h3><a href="https://github.com/sh4faq/fruit-ninja-web" target="_blank" rel="noopener">Fruit Ninja, by hand</a></h3>
+          <p class="card-kind">Creative coding, 2026</p>
+          <p class="desc">A full Fruit Ninja clone played with real fingers over a webcam. MediaPipe tracks your fingertips for slicing, and face tracking moves the 3D box behind the fruit as you move your head. About five thousand lines of plain JavaScript, HTML and CSS. Then I rebuilt it in Java for my Video Game Programming class, about 15,000 lines.</p>
+          <p class="tech">JavaScript, Java, MediaPipe, Canvas2D, Computer vision</p>
+        </article>
+        <article class="card is-small">
+          <button class="shot" type="button" data-src="pics/touchdesigner-pointcloud.mp4" data-type="video" data-caption="Point-cloud hand destruction: gesture-driven VFX in TouchDesigner" aria-label="Play the video: Point-cloud hand destruction"><img src="pics/work/point-cloud.jpg" alt="A banana made of yellow points, half of it blown apart" width="1080" height="675" loading="lazy"><span class="play"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1v10l9-5z" fill="currentColor"/></svg>Play 0:20</span></button>
+          <h3>Point-cloud hand destruction</h3>
+          <p class="card-kind">Creative coding, 2026</p>
+          <p class="desc">A 3D point cloud in TouchDesigner that you destroy with your hands. MediaPipe tracks the wrist; particles explode outward with noise displacement; a color wave sweeps through. Move your hand back and the form reassembles.</p>
+          <p class="tech">TouchDesigner, MediaPipe, GLSL, Real-time VFX</p>
+        </article>
+        <article class="card">
+          <button class="shot" type="button" data-src="pics/merchant-system.mp4" data-type="video" data-caption="Full-stack merchant system: React, Express and PostgreSQL" aria-label="Play the video: Full-stack merchant system"><img src="pics/work/merchant.jpg" alt="The merchant list in dark mode, filled with sample shops" width="1400" height="875" loading="lazy"><span class="play"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1v10l9-5z" fill="currentColor"/></svg>Play 0:46</span></button>
+          <h3><a href="https://github.com/sh4faq/Full-Stack-PERN-App" target="_blank" rel="noopener">Full-stack merchant system</a></h3>
+          <p class="card-kind">Full-stack, 2025</p>
+          <p class="desc">A full-stack app for managing merchants, with search, sorting, CSV import and export, bulk actions, undo and dark mode. Built end to end to learn the stack.</p>
+          <p class="tech">React, Node.js, Express, PostgreSQL</p>
+        </article>
+        <article class="card">
+          <button class="shot" type="button" data-src="pics/wholesome-habits.mp4" data-type="video" data-caption="Wholesome Habits: Glassmorphism nutrition consulting site" aria-label="Play the video: Wholesome Habits"><img src="pics/work/wholesome.jpg" alt="The home page of the nutrition consulting site" width="1200" height="750" loading="lazy"><span class="play"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1v10l9-5z" fill="currentColor"/></svg>Play 0:29</span></button>
+          <h3><a href="https://holisticwholesomehabits.com/" target="_blank" rel="noopener">Wholesome Habits</a></h3>
+          <p class="card-kind">Product, 2025</p>
+          <p class="desc">Nutrition consulting site for a holistic wellness coach. Glassmorphism UI with 3D tilt cards on hover, cursor-tracked highlight effects, and smooth scroll throughout, plus an FAQ and a contact form for asking about a consultation.</p>
+          <p class="tech">React, JavaScript, CSS3</p>
+        </article>
+        </div>
+        <p class="section-after">More on <a class="text-link" href="https://github.com/sh4faq" target="_blank" rel="noopener">GitHub</a>.</p>
+      </div>
+    </section>
+
+    <section class="section" id="findings">
+      <div class="wrap">
+        <div class="section-top">
+          <div><h2>Findings</h2><p class="section-note" style="margin-top:1rem">Reported on HackerOne, Bugcrowd and Intigriti. Company names are left out on purpose.</p></div>
+        </div>
+        <ol class="finds">
+        <li class="find">
+          <div><p class="kind">Monitoring &amp; observability</p><h3>Parser allowlist bypass in the SQL expression engine</h3></div>
+          <p class="desc">The fix for CVE-2026-27876 only guarded one of five AST fields skipped by vitess <code>walkSubtree</code> (<code>Into</code>); <code>load_file()</code> inside an <code>ORDER BY</code> clause reaches arbitrary files on disk. Same primitive class as CVE-2024-9264.</p>
+        </li>
+        <li class="find">
+          <div><p class="kind">Crypto platform</p><h3>Email injection in a contact form</h3></div>
+          <p class="desc">The form could be made to send mail from the platform's own domain, so it passed SPF, DKIM and DMARC like a real company email. Reported with a working proof and a suggested fix.</p>
+        </li>
+        <li class="find">
+          <div><p class="kind">Crypto platform</p><h3>Admin user enumeration via Cognito ForgotPassword</h3></div>
+          <p class="desc">Unauthenticated GraphQL query leaks the admin <code>client_id</code>; Cognito's ForgotPassword endpoint returns distinct responses for valid versus invalid usernames (<code>CodeDeliveryDetails</code> vs <code>UserNotFoundException</code>), enabling admin email enumeration with a first-letter leak in the destination field.</p>
+        </li>
+        <li class="find">
+          <div><p class="kind">Fitness tracking app</p><h3>OAuth token exposure on the public authorize page</h3></div>
+          <p class="desc">Access tokens embedded in <code>window.__STATE__</code> on the public OAuth authorize page enabled authentication bypass with a confirmed change to a test account (<code>PUT</code> to a user resource returned <code>200 OK</code>, <code>first_name</code> modified).</p>
+        </li>
+        <li class="find">
+          <div><p class="kind">Domain registry</p><h3>Hardcoded production API credentials in a public JS config</h3></div>
+          <p class="desc">Production API credentials hardcoded in a publicly-accessible JavaScript config on the provider's domain-suggestion product, granting unauthenticated access to all seven backend API endpoints.</p>
+        </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="wrap">
+        <div class="section-top"><h2>Experience</h2></div>
+        <ol class="jobs">
+        <li class="job no-pic">
+          <p class="when">Nov 2023 to Present</p>
+          <div class="job-main"><h3>Equinox</h3><p class="role">Front Desk Associate and Manager on Duty</p><p class="sub">Mamaroneck and Scarsdale, NY. Front Desk Associate at Mamaroneck from November 2023. Manager on Duty at Scarsdale, December 2025 to August 2026. Front Desk Associate at Mamaroneck again since September 2026.</p>
+            <ul class="points"><li>As Manager on Duty, ran the club when managers were out and joined General Manager strategy meetings on retention and staff performance.</li><li>Rebuilt the front desk schedule and shift structure, bringing a labor budget overrun back to zero within three months.</li><li>Handled first line tech problems at the club: BitLocker recovery with IT, Windows, printers.</li><li>Caught a member using someone else's account for nearly a month from a photo ID mismatch, and escalated it to the GM.</li><li>Trained and onboarded 10+ team members, cross trained in the Pro Shop, and covered shifts at the Hudson Yards and Printing House clubs.</li></ul></div>
+        </li>
+        <li class="job">
+          <p class="when">June 2025 to Present</p>
+          <div class="job-main"><h3>Yonkers Car Wash</h3><p class="role">Family Business</p><p class="sub">Yonkers, NY. Built the website and run the remote infrastructure.</p>
+            <ul class="points"><li>Website with online membership signup, a new point of sale system on Odoo in a phased cutover, and remote monitoring over Tailscale.</li></ul></div>
+          <button class="shot" type="button" data-src="pics/yonkers-carwash.jpg" data-type="image" data-caption="Yonkers Car Wash, Yonkers, NY" aria-label="Open the picture: Yonkers Car Wash"><img src="pics/work/storefront.jpg" alt="Two luxury cars at the Yonkers Car Wash storefront under the CAR WASH signs" width="1000" height="750" loading="lazy"></button>
+        </li>
+        <li class="job">
+          <p class="when">2023 to Feb 2025</p>
+          <div class="job-main"><h3>Central Deli &amp; Convenience</h3><p class="role">Co-owner</p><p class="sub">Mamaroneck, NY.</p>
+            <ul class="points"><li>Hired and trained a team of seven; established service standards.</li><li>Owned finances: expense tracking, overhead, profit, forecasting in Excel.</li><li>Food safety, inventory, and quality control.</li><li>Designed the full in-store menu and the digital TV menus from scratch.</li></ul></div>
+          <button class="shot" type="button" data-src="pics/central-deli-menu.jpg" data-type="image" data-caption="Central Deli &amp; Convenience, Menu I designed (also adjusted for in-store TV menus)" aria-label="Open the picture: Central Deli &amp; Convenience"><img src="pics/work/deli-menu.jpg" alt="Central Deli menu showing breakfast, sandwiches, bagels, omelets, platters, coffee, and bakery sections with illustrated food items" width="900" height="582" loading="lazy"></button>
+        </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="wrap">
+        <div class="section-top"><h2>Education &amp; credentials</h2></div>
+        <div class="edu">
+          <div><h3>Education</h3><ul>
+          <li><strong>CUNY Lehman College</strong>, B.S. Computer Science (Artificial Intelligence), GPA 3.49, Dean's List, May 2026.<span class="fine">Data structures, full-stack web, AI, machine learning, robotics, discrete math, vector calculus, probability.</span></li>
+          <li><strong>SUNY Westchester CC</strong>, Computer Science, 2021 to 2023, transferred to Lehman.</li>
+          <li><strong>Self-directed cybersecurity</strong>, 2022 to present. CTFs, HackTheBox and bug bounty programs.</li>
+          </ul></div>
+          <div><h3>Credentials</h3><ul class="creds">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="m8 12.3 2.8 2.7L16 9.5"/></svg><div><strong>Anthropic Cyber Verification Program</strong><span class="fine">Approved for dual-use security research, May 14, 2026</span></div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="m8 12.3 2.8 2.7L16 9.5"/></svg><div><strong>CompTIA Security+</strong><span class="fine">SY0-701, July 26, 2024</span></div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="m8 12.3 2.8 2.7L16 9.5"/></svg><div><strong>Google Cybersecurity Professional Certificate</strong><span class="fine">August 5, 2024</span></div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="m8 12.3 2.8 2.7L16 9.5"/></svg><div><strong>CodePath Intermediate Cybersecurity, with Honors</strong><span class="fine">Fall 2024</span></div></li>
+          </ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="section-top"><h2>About</h2></div>
+        <div class="about">
+          <div class="about-text"><p>Based in New York. English at work, Arabic at home. I've been writing code since 2021, and most of it has come from being annoyed at someone else's software.</p><p>Burp Suite was a GUI; I wrote an API on top of it. Recon was getting repetitive, so I added ten tools to MCP Kali Server and let an AI run them for me. The maintainer reviewed it and merged. I wanted my own tanks in Red Alert 2, so I spent a weekend in hex dumps of its voxel files and came out with a Blender exporter. In December I got a root shell on my own security camera recorder through its serial port. None of this was assigned. I just don't like waiting.</p><p>Finished CS at CUNY Lehman in May 2026. I read disassembly for fun and write CRUD apps for money. People keep asking me which side I want to be on. So far the answer is yes.</p></div>
+          <dl class="skills"><dt>Daily drivers</dt><dd>Python, JavaScript, Bash, Java, React, Node.js, Express, PostgreSQL.</dd><dt>Security</dt><dd>Burp Suite, Ghidra, Cheat Engine, Wireshark, Nmap, SQLMap, Hydra, John the Ripper, Metasploit, SNORT, Splunk, Auditd, subfinder, httpx, nuclei, ffuf, gobuster, arjun, subzy, waybackurls, Shodan.</dd><dt>Infrastructure</dt><dd>Proxmox, Docker, VMware, Hyper-V, Tailscale, RDP/VNC, Active Directory, TCP/IP, DNS, Group Policy.</dd></dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="reach" id="reach">
+      <div class="wrap">
+        <h2>Get in touch</h2>
+        <a class="mail" href="mailto:hamzehemreish37@gmail.com">hamzehemreish37@gmail.com</a>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="Hamzeh_Emreish_Resume.pdf" download>Download my resume</a>
+          <a class="btn" href="https://www.linkedin.com/in/hamzeh-emreish" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/sh4faq" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
     </section>
 
   </main>
 
-  <!-- TERMINAL EASTER EGG (hidden until triggered) -->
-  <div id="terminal-overlay" class="terminal-overlay" aria-hidden="true">
-    <div class="terminal-frame">
-      <div class="terminal-header">
-        <div class="terminal-dots" aria-hidden="true">
-          <span class="dot dot-red"></span>
-          <span class="dot dot-yellow"></span>
-          <span class="dot dot-green"></span>
-        </div>
-        <div class="terminal-title">visitor@hamzeh.hack (zsh)</div>
-        <button class="terminal-close" id="terminal-close" aria-label="Close terminal">esc</button>
-      </div>
-      <div class="terminal-body" id="terminal-output">
-        <div class="terminal-line">
-          <span class="terminal-welcome">Welcome. Type <span class="cmd-highlight">help</span> for commands. Try <span class="cmd-highlight">about</span>.</span>
-        </div>
-      </div>
-      <div class="terminal-input-line">
-        <span class="terminal-prompt">visitor@hamzeh.hack:~$&nbsp;</span>
-        <input type="text" id="terminal-input" class="terminal-input" autocomplete="off" spellcheck="false">
-        <span class="terminal-cursor"></span>
-      </div>
-    </div>
-  </div>
-
   <footer class="footer">
-    <div class="footer-inner">
+    <div class="wrap">
       <span>© 2026 Hamzeh Emreish</span>
-      <span class="footer-hint">Press <kbd>/</kbd> to open a terminal.</span>
+      <span class="who"><b>whoami</b> a builder who reads patch diffs for fun.</span>
+      <span class="key-hint">Press <kbd>/</kbd> to open a terminal.</span>
     </div>
   </footer>
 
-  <!-- LIGHTBOX (opens when a project preview is clicked) -->
-  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Media preview" aria-modal="true">
-    <div class="lightbox-backdrop" data-lightbox-close></div>
-    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close preview">
-      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+  <!-- Large view, opens when a picture or video is clicked -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Large view" aria-modal="true">
+    <div class="lightbox-backdrop" data-close></div>
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close the large view">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
     </button>
-    <div class="lightbox-stage" id="lightbox-stage" role="document"></div>
+    <div class="lightbox-stage" id="lightbox-stage"></div>
     <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+
+  <!-- Terminal, opens with the / key -->
+  <div id="terminal-overlay" class="terminal-overlay" aria-hidden="true">
+    <div class="terminal-frame" role="dialog" aria-label="Terminal">
+      <div class="terminal-header">
+        <div class="terminal-title">visitor@hamzehemreish.com</div>
+        <button class="terminal-close" id="terminal-close" type="button" aria-label="Close the terminal">esc</button>
+      </div>
+      <div class="terminal-body" id="terminal-output">
+        <div class="terminal-line">Welcome. Type <span class="cmd-highlight">help</span> for commands. Try <span class="cmd-highlight">about</span>.</div>
+      </div>
+      <div class="terminal-input-line">
+        <span class="terminal-prompt">visitor@hamzehemreish.com:~$&nbsp;</span>
+        <input type="text" id="terminal-input" class="terminal-input" autocomplete="off" spellcheck="false" aria-label="Terminal command">
+      </div>
+    </div>
   </div>
 
   <script src="js/terminal.js"></script>
