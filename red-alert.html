@@ -58,7 +58,7 @@
       <div class="wrap">
         <h2>What a tank file looks like</h2>
         <div class="prose">
-          <p>A vehicle in this game is built from small cubes called voxels. Its file says where each cube sits, what colour it has and which way it faces.</p>
+          <p>A vehicle in this game is built from small cubes called voxels. Its file says where each cube sits, what color it has and which way it faces.</p>
           <p>Fans of the game worked this format out years ago and wrote it down. I wanted to understand it myself, so I worked through the files in hex dumps. These are the first 48 bytes of my Arbalest tank.</p>
         </div>
         <div class="hex" tabindex="0" role="group" aria-label="The first 48 bytes of the file"><table><tr><td>000000</td><td class="k1">56</td><td class="k1">6F</td><td class="k1">78</td><td class="k1">65</td><td class="k1">6C</td><td class="k1">20</td><td class="k1">41</td><td class="k1">6E</td><td class="k1">69</td><td class="k1">6D</td><td class="k1">61</td><td class="k1">74</td><td class="k1">69</td><td class="k1">6F</td><td class="k1">6E</td><td>00</td><td class="a">Voxel Animation.</td></tr><tr><td>000010</td><td>01</td><td>00</td><td>00</td><td>00</td><td class="k2">01</td><td class="k2">00</td><td class="k2">00</td><td class="k2">00</td><td>01</td><td>00</td><td>00</td><td>00</td><td class="k3">68</td><td class="k3">83</td><td class="k3">01</td><td class="k3">00</td><td class="a">............h...</td></tr><tr><td>000020</td><td class="k4">10</td><td class="k4">1F</td><td>00</td><td>00</td><td>00</td><td>AB</td><td>00</td><td>AB</td><td>00</td><td>AB</td><td>AB</td><td>00</td><td>AB</td><td>00</td><td>57</td><td>FF</td><td class="a">..............W.</td></tr></table></div>
@@ -66,7 +66,7 @@
           <li><i class="k1"></i><span><b>What kind of file it is.</b> The text on the right reads Voxel Animation.</span></li>
           <li><i class="k2"></i><span><b>How many parts are inside.</b> This file has one, the hull. The turret has a file of its own.</span></li>
           <li><i class="k3"></i><span><b>How much room the cubes take.</b> Here it is 99,176 bytes.</span></li>
-          <li><i class="k4"></i><span><b>Which colours belong to the player.</b> Numbers 16 to 31 turn red, blue or gold in the game.</span></li>
+          <li><i class="k4"></i><span><b>Which colors belong to the player.</b> Numbers 16 to 31 turn red, blue or gold in the game.</span></li>
         </ul>
       </div>
     </section>
@@ -82,8 +82,8 @@
           <ul class="hex-key is-list">
             <li><i class="k3"></i><span><b>Skip eight.</b> The lowest eight places are empty.</span></li>
             <li><i class="k2"></i><span><b>Four cubes follow.</b> The same number stands at the end again.</span></li>
-            <li><i class="k1"></i><span><b>Colours 92, 91 and 90.</b> Three shades of steel out of the game's 256 colours.</span></li>
-            <li><i class="k4"></i><span><b>Colour 26.</b> This cube takes the player's colour.</span></li>
+            <li><i class="k1"></i><span><b>Colors 92, 91 and 90.</b> Three shades of steel out of the game's 256 colors.</span></li>
+            <li><i class="k4"></i><span><b>Color 26.</b> This cube takes the player's color.</span></li>
             <li><i class="k0"></i><span><b>The bytes between them.</b> The direction each cube faces, so the game can light it.</span></li>
           </ul>
         </div>
@@ -106,9 +106,9 @@
             <p>A Python script places every cube. The Arbalest has 34,707 of them, hull and turret together.</p>
           </li>
           <li>
-            <button class="shot" type="button" data-src="pics/work/ra-colours.jpg" data-type="image" data-caption="The Moloch in four player colours" aria-label="Open the picture: The Moloch in four player colours"><img src="pics/work/ra-colours.jpg" alt="The Moloch four times, with gold, red, blue and green plates" width="900" height="900" loading="lazy"></button>
+            <button class="shot" type="button" data-src="pics/work/ra-colours.jpg" data-type="image" data-caption="The Moloch in four player colors" aria-label="Open the picture: The Moloch in four player colors"><img src="pics/work/ra-colours.jpg" alt="The Moloch four times, with gold, red, blue and green plates" width="900" height="900" loading="lazy"></button>
             <h3>Paint it</h3>
-            <p>Sixteen of the game's colours change with the player, so one tank can fight for any side.</p>
+            <p>Sixteen of the game's colors change with the player, so one tank can fight for any side.</p>
           </li>
           <li>
             <button class="shot" type="button" data-src="pics/work/ra-turn.png" data-type="image" data-caption="The Arbalest from eight sides, at the size the game draws it, enlarged" aria-label="Open the picture: The Arbalest from eight sides, at the size the game draws it, enlarged"><img src="pics/work/ra-turn.png" alt="The Arbalest seen from eight directions, set in a circle" width="1080" height="1080" loading="lazy"></button>
@@ -129,9 +129,9 @@
         <h2>The units</h2>
         <div class="prose"><p>Eight new units, all running in the game. The pictures are drawn from the same files the game loads.</p></div>
         <ul class="units">
-          <li><button class="shot" type="button" data-src="pics/work/ra-arbalest.jpg" data-type="image" data-caption="Arbalest" aria-label="Open the picture: Arbalest"><img src="pics/work/ra-arbalest.jpg" alt="The Arbalest, a light grey tank with gold rings on its gun" width="960" height="720" loading="lazy"></button><h3>Arbalest</h3><p>A light, fast tank with a long gun.</p></li>
+          <li><button class="shot" type="button" data-src="pics/work/ra-arbalest.jpg" data-type="image" data-caption="Arbalest" aria-label="Open the picture: Arbalest"><img src="pics/work/ra-arbalest.jpg" alt="The Arbalest, a light gray tank with gold rings on its gun" width="960" height="720" loading="lazy"></button><h3>Arbalest</h3><p>A light, fast tank with a long gun.</p></li>
           <li><button class="shot" type="button" data-src="pics/work/ra-reaver.jpg" data-type="image" data-caption="Reaver" aria-label="Open the picture: Reaver"><img src="pics/work/ra-reaver.jpg" alt="The Reaver, a dark tank with a pale coil around its gun" width="960" height="720" loading="lazy"></button><h3>Reaver</h3><p>Fires three bolts of lightning at a time.</p></li>
-          <li><button class="shot" type="button" data-src="pics/work/ra-cerberus.jpg" data-type="image" data-caption="Cerberus" aria-label="Open the picture: Cerberus"><img src="pics/work/ra-cerberus.jpg" alt="The Cerberus, a dark tank with three nozzles and a plough" width="960" height="720" loading="lazy"></button><h3>Cerberus</h3><p>Three flame throwers on one turret.</p></li>
+          <li><button class="shot" type="button" data-src="pics/work/ra-cerberus.jpg" data-type="image" data-caption="Cerberus" aria-label="Open the picture: Cerberus"><img src="pics/work/ra-cerberus.jpg" alt="The Cerberus, a dark tank with three nozzles and a plow" width="960" height="720" loading="lazy"></button><h3>Cerberus</h3><p>Three flame throwers on one turret.</p></li>
           <li><button class="shot" type="button" data-src="pics/work/ra-moloch.jpg" data-type="image" data-caption="Moloch" aria-label="Open the picture: Moloch"><img src="pics/work/ra-moloch.jpg" alt="The Moloch, a large dark tank with a toothed ram" width="960" height="720" loading="lazy"></button><h3>Moloch</h3><p>Slow and heavy, with the longest reach of them all.</p></li>
           <li><button class="shot" type="button" data-src="pics/work/ra-seraph.jpg" data-type="image" data-caption="Seraph" aria-label="Open the picture: Seraph"><img src="pics/work/ra-seraph.jpg" alt="The Seraph, an aircraft with a large ring on top" width="960" height="720" loading="lazy"></button><h3>Seraph</h3><p>An aircraft with a beam weapon and a turning ring.</p></li>
           <li><button class="shot" type="button" data-src="pics/work/ra-tempest.jpg" data-type="image" data-caption="Tempest" aria-label="Open the picture: Tempest"><img src="pics/work/ra-tempest.jpg" alt="The Tempest, an aircraft with wide curved wings" width="960" height="720" loading="lazy"></button><h3>Tempest</h3><p>Sends out eight small missiles at a time.</p></li>
@@ -144,7 +144,7 @@
     <section class="story-sec moving">
       <div class="wrap">
         <h2>Buildings that move</h2>
-        <div class="prose"><p>I also put new buildings in the middle of one map. They belong to nobody until a player sends an engineer in. Each one is a short animation, drawn by script in the game's own colours.</p></div>
+        <div class="prose"><p>I also put new buildings in the middle of one map. They belong to nobody until a player sends an engineer in. Each one is a short animation, drawn by script in the game's own colors.</p></div>
         <ul class="four">
           <li><img src="pics/work/ra-reactor.webp" data-still="pics/work/ra-reactor.png" alt="A reactor with rings that turn around a glowing ball" width="549" height="483" loading="lazy"><h3>Helion Reactor</h3><p>Gives its owner power.</p></li>
           <li><img src="pics/work/ra-radar.webp" data-still="pics/work/ra-radar.png" alt="A radar station with a large dish that turns" width="600" height="399" loading="lazy"><h3>Skywatch Array</h3><p>Uncovers the whole map.</p></li>
